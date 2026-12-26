@@ -125,9 +125,6 @@
 - [LogicGraph: Benchmarking Multi-Path Logical Reasoning via Neuro-Symbolic Generation and Verification](https://arxiv.org/abs/2602.21044)<br>
   枚举事实和规则支持的最小证明，检验模型能否找出多条有效推导路径。
 
-- [Do Large Language Models Understand Data Visualization Rules?](https://arxiv.org/abs/2602.20137)<br>
-  将图表设计约束改写为自然语言，用逻辑求解结果校验模型的违规判断。
-
 ### 2026-01
 
 - [OpenExempt: A Diagnostic Benchmark for Legal Reasoning and a Framework for Creating Custom Benchmarks on Demand](https://arxiv.org/abs/2601.13183)<br>
@@ -142,6 +139,9 @@
 
 - [Conflict-Aware Fusion: Mitigating Logic Inertia in Large Language Models via Structured Cognitive Priors](https://arxiv.org/abs/2512.06393) · [GitHub](https://github.com/14H034160212/lemo)<br>
   删掉必要或冗余规则，检验模型能否只在答案应变时改判。
+
+- [Do Large Language Models Understand Data Visualization Rules?](https://arxiv.org/abs/2602.20137)<br>
+  将图表设计约束改写为自然语言，用逻辑求解结果校验模型的违规判断。
 
 ### 2025-11
 
@@ -161,7 +161,7 @@
 
 ### 2025-09
 
-- [MuSLR: Multimodal Symbolic Logical Reasoning](https://arxiv.org/abs/2509.25851) · [项目](https://llm-symbol.github.io/MuSLR)<br>
+- [MuSLR: Multimodal Symbolic Logical Reasoning](https://arxiv.org/abs/2509.25851) · [GitHub](https://github.com/Aiden0526/MuSLR) · [项目](https://llm-symbol.github.io/MuSLR)<br>
   将三十五种原子规则组合成图文推理链，分模块核验跨模态规则应用。
 
 - [Large Language Models Imitate Logical Reasoning, but at what Cost?](https://arxiv.org/abs/2509.12645)<br>

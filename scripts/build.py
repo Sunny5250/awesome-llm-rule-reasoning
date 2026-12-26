@@ -80,8 +80,8 @@ def safe(text):
     return re.sub(r'([\[\]|*])', r'\\\1', text)
 
 
-def resources(p, limit=None):
-    return ' · '.join(f'[{label(url)}]({url})' for url in p['resources'][:limit])
+def resources(p):
+    return ' · '.join(f'[{label(url)}]({url})' for url in p['resources'])
 
 
 def entry(p):
@@ -127,6 +127,67 @@ def bibtex(p):
         '  ' + k + ' = {' + v + '}' for k, v in data.items()) + '\n}\n'
 
 
+def venue_year(p):
+    if not p['venue']:
+        return 'arXiv', p['date'][:4]
+    name, year = p['venue'].rsplit(' ', 1)
+    if not re.fullmatch(r'20\d\d', year):
+        raise ValueError(f"Expected a publication year for {p['title']}")
+    return name, year
+
+
+def paper_row(p):
+    venue, _ = venue_year(p)
+    title = f"[{safe(p['title'])}]({p['paper']})"
+    if p['venue'] and p['other_version']:
+        venue = f"[{safe(venue)}]({p['other_version']})"
+    else:
+        venue = safe(venue)
+    hosts = {'github.com': 'GitHub', 'gitee.com': 'Gitee', 'gitlab.com': 'GitLab'}
+    code = []
+    for url in p['resources']:
+        host = urlsplit(url).hostname
+        if host in hosts:
+            code.append(f'[{hosts[host]}]({url})')
+    return f"| {title} | {venue} | {' · '.join(code) or '—'} |"
+
+
+def readme_fields(rows, chinese=False):
+    language = ('[English](README.md) · **简体中文** · [中文导读](docs/all.md)'
+                if chinese else '**English** · [简体中文](README.zh-CN.md)')
+    columns = '| 论文 | 发表会议或期刊 | 代码 |' if chinese else '| Paper | Venue | Code |'
+    categories = [
+        ('benchmarks', 'Benchmarks', '推理基准', False, 'B'),
+        ('methods', 'Methods', '推理方法', False, 'M'),
+        ('induction-benchmarks', 'Rule Induction Benchmarks', '规则归纳基准', True, 'B'),
+        ('induction-methods', 'Rule Induction Methods', '规则归纳方法', True, 'M'),
+    ]
+    groups = {}
+    for p in rows:
+        year = venue_year(p)[1]
+        for key, _, _, learning, role in categories:
+            if (p['topic'] in LEARNING) == learning and role in p['roles']:
+                groups.setdefault(year, {}).setdefault(key, []).append(p)
+
+    navigation, body = [], []
+    for year in sorted(groups, reverse=True):
+        links = []
+        body.append(f'## {year}')
+        for key, en, zh, _, _ in categories:
+            if key not in groups[year]:
+                continue
+            heading = zh if chinese else en
+            anchor = f'{key}-{year}'
+            links.append(f'[{heading}](#{anchor})')
+            body.append(f'<a id="{anchor}"></a>\n\n### {heading}')
+            table = [columns, '| --- | --- | --- |']
+            table.extend(paper_row(p) for p in groups[year][key])
+            body.append('\n'.join(table))
+        navigation.append(f"**[{year}](#{year})**　" + ' · '.join(links))
+    return {'LANGUAGE': language, 'CONTENTS': '<br>\n'.join(navigation),
+            'PAPERS': '\n\n'.join(body)}
+
+
 def views(rows):
     applied = [p for p in rows if p['topic'] not in LEARNING]
     induced = [p for p in rows if p['topic'] in LEARNING]
@@ -159,20 +220,8 @@ def views(rows):
             src = src.replace('@@' + key + '@@', str(val))
         return src.rstrip() + '\n'
 
-    by_id = {p['paper'].rstrip('/').rsplit('/', 1)[1]: p for p in rows}
-
-    def featured(match):
-        key, name, note = match.groups()
-        p = by_id[key.replace('_', '.')]
-        links = resources(p, limit=1)
-        link = f" · {links}" if links else ""
-        return f"| [{name}]({p['paper']}){link} | {note} |"
-
-    front = template('readme.md.in', dict(CORE=len(applied), INDUCTION=len(induced)))
-    front = re.sub(r'^@@P([0-9_]+)@@ (.+?) \| (.+)$', featured, front, flags=re.M)
-    if '@@' in front:
-        raise ValueError('Unresolved front page template')
-    yield 'README.md', front
+    for page_name, chinese in [('README.md', False), ('README.zh-CN.md', True)]:
+        yield page_name, template('readme.md.in', readme_fields(rows, chinese))
     fields = dict(START=START[:7].replace('-', '.'), END=END[:7].replace('-', '.'))
     payload = json.dumps(dict(topics=TOPICS, learning=sorted(LEARNING), papers=rows), ensure_ascii=False, separators=(',', ':'))
     yield 'index.html', template('search.html.in', dict(PAYLOAD=payload.replace('<', '\\u003c'), **fields))

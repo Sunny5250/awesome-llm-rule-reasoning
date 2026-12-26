@@ -39,7 +39,7 @@
 - [Coding LLMs Can Be Harnessed to Learn Interpretable Models from Data](https://arxiv.org/abs/2610.14006) · [GitHub](https://github.com/Sylindril/CLIPPER)<br>
   让代码模型从标注样例逐条归纳分类规则，检验整套规则的预测误差。
 
-- [Witness: Discovery, Deciphering, and Epiphany in Interactive Puzzle Environments](https://arxiv.org/abs/2609.32208) · [项目](https://witnessbench.ai)<br>
+- [Witness: Discovery, Deciphering, and Epiphany in Interactive Puzzle Environments](https://arxiv.org/abs/2609.32208) · [GitHub](https://github.com/fleet-ai/witnessbench) · [项目](https://witnessbench.ai)<br>
   比较智能体自行发现与直接获知网格游戏规则时的表现，分离归纳和执行。
 
 - [Data Quality Rule Generation with LLMs](https://arxiv.org/abs/2609.06053)<br>

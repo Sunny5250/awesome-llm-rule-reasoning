@@ -182,7 +182,7 @@
 - [SemTree: Judge-Aware Semantic Decision Trees for Inspectable and Repairable Rule Decisions](https://arxiv.org/abs/2610.13999)<br>
   让模型在决策树中逐项判断条件、豁免和信息缺失，并定位错误分支。
 
-- [Witness: Discovery, Deciphering, and Epiphany in Interactive Puzzle Environments](https://arxiv.org/abs/2609.32208) · [项目](https://witnessbench.ai)<br>
+- [Witness: Discovery, Deciphering, and Epiphany in Interactive Puzzle Environments](https://arxiv.org/abs/2609.32208) · [GitHub](https://github.com/fleet-ai/witnessbench) · [项目](https://witnessbench.ai)<br>
   比较智能体自行发现与直接获知网格游戏规则时的表现，分离归纳和执行。
 
 - [GRACE: Grounded Adversarial Reasoning over Canadian Law](https://arxiv.org/abs/2609.23726)<br>
@@ -436,9 +436,6 @@
 - [LogicGraph: Benchmarking Multi-Path Logical Reasoning via Neuro-Symbolic Generation and Verification](https://arxiv.org/abs/2602.21044)<br>
   枚举事实和规则支持的最小证明，检验模型能否找出多条有效推导路径。
 
-- [Do Large Language Models Understand Data Visualization Rules?](https://arxiv.org/abs/2602.20137)<br>
-  将图表设计约束改写为自然语言，用逻辑求解结果校验模型的违规判断。
-
 - [Causality by Abstraction: Symbolic Rule Learning in Multivariate Timeseries with Large Language Models](https://arxiv.org/abs/2602.17829)<br>
   模型从仿真轨迹提炼带延迟条件的时序规则，用反事实输入检验泛化。
 
@@ -487,6 +484,9 @@
 - [Learned-Rule-Augmented Large Language Model Evaluators](https://arxiv.org/abs/2512.01958)<br>
   模型用树搜索从评分数据提炼判分规则，再学习如何按规则评价新答案。
 
+- [Do Large Language Models Understand Data Visualization Rules?](https://arxiv.org/abs/2602.20137)<br>
+  将图表设计约束改写为自然语言，用逻辑求解结果校验模型的违规判断。
+
 ### 2025-11
 
 - [SVBRD-LLM: Self-Verifying Behavioral Rule Discovery for Autonomous Vehicle Identification](https://arxiv.org/abs/2511.14977)<br>
@@ -518,7 +518,7 @@
 - [Policy-Aware Generative AI for Safe, Auditable Data Access Governance](https://arxiv.org/abs/2510.23474)<br>
   对照访问政策逐步核验身份、数据类别和用途，给出放行、拒绝或附条件批准决定。
 
-- [HSCodeComp: A Realistic and Expert-level Benchmark for Deep Search Agents in Hierarchical Rule Application](https://arxiv.org/abs/2510.19631) · [数据](https://huggingface.co/datasets/AIDC-AI/HSCodeComp)<br>
+- [HSCodeComp: A Realistic and Expert-level Benchmark for Deep Search Agents in Hierarchical Rule Application](https://arxiv.org/abs/2510.19631) · [GitHub](https://github.com/ATH-MaaS/Marco-DeepResearch/tree/main/Marco-DeepResearch-Family/HSCodeComp) · [数据](https://huggingface.co/datasets/AIDC-AI/HSCodeComp)<br>
   依据分层关税归类规则，从含噪商品描述推定十位商品编码。
 
 - [RLIE: Rule Generation with Logistic Regression, Iterative Refinement, and Evaluation for Large Language Models](https://arxiv.org/abs/2510.19698)<br>
@@ -556,7 +556,7 @@
 
 ### 2025-09
 
-- [MuSLR: Multimodal Symbolic Logical Reasoning](https://arxiv.org/abs/2509.25851) · [项目](https://llm-symbol.github.io/MuSLR)<br>
+- [MuSLR: Multimodal Symbolic Logical Reasoning](https://arxiv.org/abs/2509.25851) · [GitHub](https://github.com/Aiden0526/MuSLR) · [项目](https://llm-symbol.github.io/MuSLR)<br>
   将三十五种原子规则组合成图文推理链，分模块核验跨模态规则应用。
 
 - [Cogito, Ergo Ludo: An Agent that Learns to Play by Reasoning and Planning](https://arxiv.org/abs/2509.25052)<br>
@@ -754,7 +754,7 @@
 - [Mars: Situated Inductive Reasoning in an Open-World Environment](https://arxiv.org/abs/2410.08126) · [GitHub](https://github.com/XiaojuanTang/Mars)<br>
   修改挖矿产出与合成配方，让智能体回顾交互轨迹归纳规则并规划行动。
 
-- [KOR-Bench: Benchmarking Language Models on Knowledge-Orthogonal Reasoning Tasks](https://arxiv.org/abs/2410.06526) · [项目](https://kor-bench.github.io/)<br>
+- [KOR-Bench: Benchmarking Language Models on Knowledge-Orthogonal Reasoning Tasks](https://arxiv.org/abs/2410.06526) · [GitHub](https://github.com/KOR-Bench/KOR-Bench) · [项目](https://kor-bench.github.io/)<br>
   给出陌生的运算和游戏规则，减少解题对已有知识的依赖。
 
 - [WALL-E: World Alignment by Rule Learning Improves World Model-based LLM Agents](https://arxiv.org/abs/2410.07484) · [GitHub](https://github.com/elated-sawyer/WALL-E)<br>

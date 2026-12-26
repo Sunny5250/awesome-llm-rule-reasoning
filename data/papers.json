@@ -1316,6 +1316,7 @@
     "name": "WitnessBench / WitnessGym",
     "summary": "比较智能体自行发现与直接获知网格游戏规则时的表现，分离归纳和执行。",
     "resources": [
+      "https://github.com/fleet-ai/witnessbench",
       "https://witnessbench.ai"
     ],
     "venue": ""
@@ -2609,7 +2610,7 @@
       "Enrico Santus"
     ],
     "paper": "https://arxiv.org/abs/2605.16052",
-    "other_version": "",
+    "other_version": "https://aclanthology.org/2026.surgellm-1.23/",
     "roles": [
       "B",
       "D"
@@ -2620,7 +2621,7 @@
     "resources": [
       "https://github.com/HLR/Legal-Reasoning"
     ],
-    "venue": ""
+    "venue": "SURGeLLM 2026"
   },
   {
     "date": "2026-05-14",
@@ -2720,7 +2721,7 @@
       "Tomas Pfister"
     ],
     "paper": "https://arxiv.org/abs/2604.15505",
-    "other_version": "",
+    "other_version": "https://openreview.net/forum?id=8vHvGcw9Ek",
     "roles": [
       "B",
       "M"
@@ -2729,7 +2730,7 @@
     "name": "PolicyBank",
     "summary": "人为删改工具授权条款，让模型根据纠错反馈补全权限条件。",
     "resources": [],
-    "venue": ""
+    "venue": "COLM 2026"
   },
   {
     "date": "2026-04-14",
@@ -3085,7 +3086,7 @@
       "Kaicheng Yu"
     ],
     "paper": "https://arxiv.org/abs/2603.01637",
-    "other_version": "",
+    "other_version": "https://cvpr.thecvf.com/virtual/2026/poster/39213",
     "roles": [
       "B",
       "M"
@@ -3094,7 +3095,7 @@
     "name": "DriveCombo / Rule2Scene",
     "summary": "把交通规则转成动态道路场景，逐级测试多项规则同时适用和冲突时的判断。",
     "resources": [],
-    "venue": ""
+    "venue": "CVPR 2026"
   },
   {
     "date": "2026-03-02",
@@ -3149,28 +3150,6 @@
     "venue": "EMNLP 2026"
   },
   {
-    "date": "2026-02-23",
-    "date_source": "arXiv",
-    "title": "Do Large Language Models Understand Data Visualization Rules?",
-    "authors": [
-      "Martin Sinnona",
-      "Valentin Bonas",
-      "Emmanuel Iarussi",
-      "Viviana Siless"
-    ],
-    "paper": "https://arxiv.org/abs/2602.20137",
-    "other_version": "",
-    "roles": [
-      "B",
-      "D"
-    ],
-    "topic": "domain",
-    "name": "",
-    "summary": "将图表设计约束改写为自然语言，用逻辑求解结果校验模型的违规判断。",
-    "resources": [],
-    "venue": ""
-  },
-  {
     "date": "2026-02-19",
     "date_source": "arXiv",
     "title": "Causality by Abstraction: Symbolic Rule Learning in Multivariate Timeseries with Large Language Models",
@@ -3199,7 +3178,7 @@
       "Shekhar Jain"
     ],
     "paper": "https://arxiv.org/abs/2601.19255",
-    "other_version": "",
+    "other_version": "https://openreview.net/forum?id=FoYEu4OHzq",
     "roles": [
       "M"
     ],
@@ -3207,7 +3186,7 @@
     "name": "",
     "summary": "让大模型把供应链异常判定经验写成检测规则，再根据标注反复修订。",
     "resources": [],
-    "venue": ""
+    "venue": "ICLR TSALM Workshop 2026"
   },
   {
     "date": "2026-01-26",
@@ -3416,7 +3395,7 @@
       "Marco Gruteser"
     ],
     "paper": "https://arxiv.org/abs/2512.05065",
-    "other_version": "",
+    "other_version": "https://www.petsymposium.org/popets/2026/popets-2026-0087.php",
     "roles": [
       "M"
     ],
@@ -3424,7 +3403,7 @@
     "name": "ARIEL",
     "summary": "结合模型和逻辑蕴含规则，判断用户既往授权能否推出新数据请求的许可。",
     "resources": [],
-    "venue": ""
+    "venue": "PoPETs 2026"
   },
   {
     "date": "2025-12-03",
@@ -3436,7 +3415,7 @@
       "Stefan Riezler"
     ],
     "paper": "https://arxiv.org/abs/2512.03838",
-    "other_version": "",
+    "other_version": "https://openreview.net/forum?id=q2Wey9OaME",
     "roles": [
       "B",
       "M"
@@ -3445,7 +3424,7 @@
     "name": "",
     "summary": "按重症评分指南和本地例外生成推导链，训练模型从临床指标计算评分。",
     "resources": [],
-    "venue": ""
+    "venue": "ML4H 2026"
   },
   {
     "date": "2025-12-01",
@@ -3465,6 +3444,28 @@
     "summary": "模型用树搜索从评分数据提炼判分规则，再学习如何按规则评价新答案。",
     "resources": [],
     "venue": ""
+  },
+  {
+    "date": "2025-12",
+    "date_source": "NeurIPS LXAI Workshop",
+    "title": "Do Large Language Models Understand Data Visualization Rules?",
+    "authors": [
+      "Martin Sinnona",
+      "Valentin Bonas",
+      "Emmanuel Iarussi",
+      "Viviana Siless"
+    ],
+    "paper": "https://arxiv.org/abs/2602.20137",
+    "other_version": "https://www.latinxinai.org/neurips-2025",
+    "roles": [
+      "B",
+      "D"
+    ],
+    "topic": "domain",
+    "name": "",
+    "summary": "将图表设计约束改写为自然语言，用逻辑求解结果校验模型的违规判断。",
+    "resources": [],
+    "venue": "NeurIPS LXAI Workshop 2025"
   },
   {
     "date": "2025-11-18",
@@ -3664,7 +3665,7 @@
       "John R. Talburt"
     ],
     "paper": "https://arxiv.org/abs/2510.23474",
-    "other_version": "",
+    "other_version": "https://doi.org/10.1109/KSE68178.2025.11309632",
     "roles": [
       "M"
     ],
@@ -3672,7 +3673,7 @@
     "name": "",
     "summary": "对照访问政策逐步核验身份、数据类别和用途，给出放行、拒绝或附条件批准决定。",
     "resources": [],
-    "venue": ""
+    "venue": "KSE 2025"
   },
   {
     "date": "2025-10-22",
@@ -3698,6 +3699,7 @@
     "name": "HSCodeComp",
     "summary": "依据分层关税归类规则，从含噪商品描述推定十位商品编码。",
     "resources": [
+      "https://github.com/ATH-MaaS/Marco-DeepResearch/tree/main/Marco-DeepResearch-Family/HSCodeComp",
       "https://huggingface.co/datasets/AIDC-AI/HSCodeComp"
     ],
     "venue": "ACL 2026"
@@ -3713,7 +3715,7 @@
       "Yutao Yue"
     ],
     "paper": "https://arxiv.org/abs/2510.19698",
-    "other_version": "",
+    "other_version": "https://proceedings.mlr.press/v306/yang26cm.html",
     "roles": [
       "M"
     ],
@@ -3721,7 +3723,7 @@
     "name": "RLIE",
     "summary": "大模型生成并修订分类规则，用逻辑回归赋权，比较加权执行与提示推理。",
     "resources": [],
-    "venue": ""
+    "venue": "ICML 2026"
   },
   {
     "date": "2025-10-21",
@@ -3763,7 +3765,7 @@
       "Zhiyuan Liu"
     ],
     "paper": "https://arxiv.org/abs/2510.17602",
-    "other_version": "",
+    "other_version": "https://doi.org/10.1609/aaai.v40i42.40906",
     "roles": [
       "B",
       "M"
@@ -3774,7 +3776,7 @@
     "resources": [
       "https://github.com/thunlp/LexChain"
     ],
-    "venue": ""
+    "venue": "AAAI 2026"
   },
   {
     "date": "2025-10-14",
@@ -3791,7 +3793,7 @@
       "Zhongyu Wei"
     ],
     "paper": "https://arxiv.org/abs/2510.12563",
-    "other_version": "",
+    "other_version": "https://openreview.net/forum?id=8USxc43D3I",
     "roles": [
       "B"
     ],
@@ -3799,7 +3801,7 @@
     "name": "HardcoreLogic",
     "summary": "改写十类游戏的常用规则，测试模型能否适应陌生玩法。",
     "resources": [],
-    "venue": ""
+    "venue": "ICLR 2026"
   },
   {
     "date": "2025-10-14",
@@ -3890,7 +3892,7 @@
       "Maciej Malicki"
     ],
     "paper": "https://arxiv.org/abs/2510.09472",
-    "other_version": "",
+    "other_version": "https://proceedings.kr.org/2026/107/",
     "roles": [
       "B",
       "M"
@@ -3899,7 +3901,7 @@
     "name": "",
     "summary": "用扩展三段论分开考查两种操作，组合不同规则和反复使用同一规则。",
     "resources": [],
-    "venue": ""
+    "venue": "KR 2026"
   },
   {
     "date": "2025-10-10",
@@ -4014,6 +4016,7 @@
     "name": "MuSLR / LogiCAM",
     "summary": "将三十五种原子规则组合成图文推理链，分模块核验跨模态规则应用。",
     "resources": [
+      "https://github.com/Aiden0526/MuSLR",
       "https://llm-symbol.github.io/MuSLR"
     ],
     "venue": "NeurIPS 2025"
@@ -4254,7 +4257,7 @@
       "Tho T. Quan"
     ],
     "paper": "https://arxiv.org/abs/2508.01263",
-    "other_version": "",
+    "other_version": "https://ceur-ws.org/Vol-4152/paper98.pdf",
     "roles": [
       "B"
     ],
@@ -4264,7 +4267,7 @@
     "resources": [
       "https://sites.google.com/view/trns-ai/challenge/"
     ],
-    "venue": ""
+    "venue": "ITADATA 2025"
   },
   {
     "date": "2025-07-22",
@@ -4415,7 +4418,7 @@
       "Kristian Kersting"
     ],
     "paper": "https://arxiv.org/abs/2506.15787",
-    "other_version": "",
+    "other_version": "https://aclanthology.org/2026.acl-long.16/",
     "roles": [
       "B",
       "M"
@@ -4426,7 +4429,7 @@
     "resources": [
       "https://github.com/ml-research/ScalableLogicalReasoning"
     ],
-    "venue": ""
+    "venue": "ACL 2026"
   },
   {
     "date": "2025-06-10",
@@ -4945,7 +4948,7 @@
       "Dacheng Tao"
     ],
     "paper": "https://arxiv.org/abs/2501.14851",
-    "other_version": "",
+    "other_version": "https://www.jmlr.org/tmlr/papers/#:~:text=JustLogic",
     "roles": [
       "B",
       "D"
@@ -4956,7 +4959,7 @@
     "resources": [
       "https://github.com/michaelchen-lab/JustLogic"
     ],
-    "venue": ""
+    "venue": "TMLR 2026"
   },
   {
     "date": "2025-01-20",
@@ -5265,7 +5268,7 @@
       "Grigoris Antoniou"
     ],
     "paper": "https://arxiv.org/abs/2410.12509",
-    "other_version": "",
+    "other_version": "https://jurisinformaticscenter.github.io/NeLaMKRR2024/",
     "roles": [
       "B",
       "D"
@@ -5274,7 +5277,7 @@
     "name": "",
     "summary": "将可撤销规则转写成自然语言，测试例外和冲突如何改变结论。",
     "resources": [],
-    "venue": ""
+    "venue": "NeLaMKRR Workshop 2024"
   },
   {
     "date": "2024-10-15",
@@ -5419,6 +5422,7 @@
     "name": "KOR-Bench",
     "summary": "给出陌生的运算和游戏规则，减少解题对已有知识的依赖。",
     "resources": [
+      "https://github.com/KOR-Bench/KOR-Bench",
       "https://kor-bench.github.io/"
     ],
     "venue": "ICLR 2025"
@@ -5465,7 +5469,7 @@
       "Jiaqi Ma"
     ],
     "paper": "https://arxiv.org/abs/2410.04759",
-    "other_version": "",
+    "other_version": "https://doi.org/10.1609/aaai.v40i45.41168",
     "roles": [
       "B",
       "M"
@@ -5476,7 +5480,7 @@
     "resources": [
       "https://github.com/Vickycth/driving-with-regulation"
     ],
-    "venue": ""
+    "venue": "AAAI 2026"
   },
   {
     "date": "2024-10-03",

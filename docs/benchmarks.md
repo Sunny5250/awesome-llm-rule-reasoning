@@ -178,9 +178,6 @@
 - [LogicGraph: Benchmarking Multi-Path Logical Reasoning via Neuro-Symbolic Generation and Verification](https://arxiv.org/abs/2602.21044)<br>
   枚举事实和规则支持的最小证明，检验模型能否找出多条有效推导路径。
 
-- [Do Large Language Models Understand Data Visualization Rules?](https://arxiv.org/abs/2602.20137)<br>
-  将图表设计约束改写为自然语言，用逻辑求解结果校验模型的违规判断。
-
 ### 2026-01
 
 - [OpenExempt: A Diagnostic Benchmark for Legal Reasoning and a Framework for Creating Custom Benchmarks on Demand](https://arxiv.org/abs/2601.13183)<br>
@@ -195,6 +192,9 @@
 
 - [Guideline-Based Medical Reasoning in LLMs](https://arxiv.org/abs/2512.03838)<br>
   按重症评分指南和本地例外生成推导链，训练模型从临床指标计算评分。
+
+- [Do Large Language Models Understand Data Visualization Rules?](https://arxiv.org/abs/2602.20137)<br>
+  将图表设计约束改写为自然语言，用逻辑求解结果校验模型的违规判断。
 
 ### 2025-11
 
@@ -212,7 +212,7 @@
 - [Normative Reasoning in Large Language Models: A Comparative Benchmark from Logical and Modal Perspectives](https://arxiv.org/abs/2510.26606) · [GitHub](https://github.com/kmineshima/NeuBAROCO)<br>
   比较义务、许可和可能性判断，检查模型能否推出规范允许的结论。
 
-- [HSCodeComp: A Realistic and Expert-level Benchmark for Deep Search Agents in Hierarchical Rule Application](https://arxiv.org/abs/2510.19631) · [数据](https://huggingface.co/datasets/AIDC-AI/HSCodeComp)<br>
+- [HSCodeComp: A Realistic and Expert-level Benchmark for Deep Search Agents in Hierarchical Rule Application](https://arxiv.org/abs/2510.19631) · [GitHub](https://github.com/ATH-MaaS/Marco-DeepResearch/tree/main/Marco-DeepResearch-Family/HSCodeComp) · [数据](https://huggingface.co/datasets/AIDC-AI/HSCodeComp)<br>
   依据分层关税归类规则，从含噪商品描述推定十位商品编码。
 
 - [LexChain: Modeling Legal Reasoning Chains for Chinese Tort Case Analysis](https://arxiv.org/abs/2510.17602) · [GitHub](https://github.com/thunlp/LexChain)<br>
@@ -241,7 +241,7 @@
 
 ### 2025-09
 
-- [MuSLR: Multimodal Symbolic Logical Reasoning](https://arxiv.org/abs/2509.25851) · [项目](https://llm-symbol.github.io/MuSLR)<br>
+- [MuSLR: Multimodal Symbolic Logical Reasoning](https://arxiv.org/abs/2509.25851) · [GitHub](https://github.com/Aiden0526/MuSLR) · [项目](https://llm-symbol.github.io/MuSLR)<br>
   将三十五种原子规则组合成图文推理链，分模块核验跨模态规则应用。
 
 - [Safety Compliance: Rethinking LLM Safety Reasoning through the Lens of Compliance](https://arxiv.org/abs/2509.22250)<br>
@@ -329,7 +329,7 @@
 - [P-FOLIO: Evaluating and Improving Logical Reasoning with Abundant Human-Written Reasoning Chains](https://arxiv.org/abs/2410.09207) · [数据](https://huggingface.co/datasets/yale-nlp/P-FOLIO)<br>
   对人工书写的证明逐步标注推理规则，测试模型的规则识别并用于微调。
 
-- [KOR-Bench: Benchmarking Language Models on Knowledge-Orthogonal Reasoning Tasks](https://arxiv.org/abs/2410.06526) · [项目](https://kor-bench.github.io/)<br>
+- [KOR-Bench: Benchmarking Language Models on Knowledge-Orthogonal Reasoning Tasks](https://arxiv.org/abs/2410.06526) · [GitHub](https://github.com/KOR-Bench/KOR-Bench) · [项目](https://kor-bench.github.io/)<br>
   给出陌生的运算和游戏规则，减少解题对已有知识的依赖。
 
 - [Driving with Regulation: Trustworthy and Interpretable Decision-Making for Autonomous Driving with Retrieval-Augmented Reasoning](https://arxiv.org/abs/2410.04759) · [GitHub](https://github.com/Vickycth/driving-with-regulation)<br>

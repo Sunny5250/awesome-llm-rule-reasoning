@@ -305,7 +305,7 @@
 
 ### 2025-09
 
-- [MuSLR: Multimodal Symbolic Logical Reasoning](https://arxiv.org/abs/2509.25851) · [项目](https://llm-symbol.github.io/MuSLR)<br>
+- [MuSLR: Multimodal Symbolic Logical Reasoning](https://arxiv.org/abs/2509.25851) · [GitHub](https://github.com/Aiden0526/MuSLR) · [项目](https://llm-symbol.github.io/MuSLR)<br>
   将三十五种原子规则组合成图文推理链，分模块核验跨模态规则应用。
 
 - [Scaling Policy Compliance Assessment in Language Models with Policy Reasoning Traces](https://arxiv.org/abs/2509.23291)<br>
