@@ -44,6 +44,15 @@ def validate(papers):
             require(p['other_version'], 'venue source')
         require(isinstance(p['roles'], list) and len(set(p['roles'])) == len(p['roles'])
                 and set() < set(p['roles']) <= ROLES.keys(), 'roles')
+        # A paper can introduce a benchmark and a differently named method.
+        if {'B', 'M'} <= set(p['roles']):
+            require(isinstance(p['name'], dict) and set(p['name']) == {'B', 'M'}, 'names by role')
+            names = p['name'].values()
+        else:
+            names = [p['name']]
+        for name in names:
+            require(isinstance(name, str) and name.strip() == name and
+                    not re.search(r'[\n\r\t<>|]', name), 'name')
         require(isinstance(p['authors'], list) and p['authors'] and all(p['authors']), 'authors')
         require(isinstance(p['resources'], list) and len(set(p['resources'])) == len(p['resources']), 'resources')
         require(p['date_source'] and p['title'] and p['summary'], 'empty value')
@@ -138,8 +147,9 @@ def venue_year(p):
     return name, year
 
 
-def paper_row(p):
-    venue, _ = venue_year(p)
+def paper_row(p, role):
+    name = p['name'][role] if isinstance(p['name'], dict) else p['name']
+    venue = ' '.join(venue_year(p))
     title = f"[{safe(p['title'])}]({p['paper']})"
     if p['venue'] and p['other_version']:
         venue = f"[{safe(venue)}]({p['other_version']})"
@@ -151,11 +161,11 @@ def paper_row(p):
         host = urlsplit(url).hostname
         if host in hosts:
             code.append(f'[{hosts[host]}]({url})')
-    return f"| {title} | {venue} | {' · '.join(code) or '—'} |"
+    return f"| {safe(name) or '—'} | {title} | {venue} | {' · '.join(code) or '—'} |"
 
 
 def section_art(rows):
-    """Render the year dividers and visual keys shared by both languages."""
+    """Render the category icons and links back to each year's sections."""
     colors = {'benchmarks': '#087b72', 'methods': '#5a49b5'}
     icons = {
         'benchmarks': 'M5 18V13 M12 18V5 M19 18V9',
@@ -169,21 +179,6 @@ def section_art(rows):
 </svg>
 """
     for year in sorted({venue_year(p)[1] for p in rows if set('BM') & set(p['roles'])}):
-        yield f'assets/year-{year}.svg', f"""<svg xmlns="http://www.w3.org/2000/svg" width="880" height="76" viewBox="0 0 880 76">
-  <rect width="880" height="76" rx="8" fill="#12273e"/>
-  <text x="24" y="55" font-family="Arial, sans-serif" font-weight="700" font-size="48" fill="white">{year}</text>
-  <g stroke-width="2" fill="none">
-    <path stroke="#395673" d="M165 38H880M646 14H880M646 62H880"/>
-    <path stroke="#47cdbd" d="M446 38H552L576 14H724L748 38H790"/>
-    <path stroke="#a19cff" d="M552 38H624L648 62H766L790 38H880"/>
-  </g>
-  <g fill="#12273e" stroke-width="3">
-    <g stroke="#47cdbd"><circle cx="446" cy="38" r="5"/><circle cx="588" cy="14" r="5"/><circle cx="709" cy="14" r="5"/></g>
-    <g stroke="#a19cff"><circle cx="664" cy="62" r="5"/><circle cx="748" cy="62" r="5"/><circle cx="824" cy="38" r="5"/></g>
-    <g stroke="white"><circle cx="552" cy="38" r="5"/><circle cx="790" cy="38" r="5"/></g>
-  </g>
-</svg>
-"""
         for slug, color in colors.items():
             for lang in ('en', 'zh'):
                 title = slug.title() if lang == 'en' else ('基准' if slug == 'benchmarks' else '方法')
@@ -205,7 +200,7 @@ def readme_fields(rows, chinese=False):
     numbers = {area: f'{i:02}' for i, area in enumerate(AREAS, 1)}
     language = ('[English](README.md) · **简体中文** · [中文导读](docs/all.md)'
                 if chinese else '**English** · [简体中文](README.zh-CN.md)')
-    columns = '| 论文 | 会议/期刊 | 代码 |' if chinese else '| Paper | Venue | Code |'
+    columns = '| 名称 | 论文 | 会议/期刊 | 代码 |' if chinese else '| Name | Paper | Venue | Code |'
     roles = {'B': 'benchmarks', 'M': 'methods'}
     groups = {}
     for p in rows:
@@ -224,7 +219,7 @@ def readme_fields(rows, chinese=False):
     anchors = {}
     top = '返回目录' if chinese else 'Back to index'
     for year in years:
-        body.append(f'<a id="{year}"></a>\n\n## ![{year}](assets/year-{year}.svg)')
+        body.append(f'## {year}')
         links = []
         for role, slug in roles.items():
             selected = [area for area in AREAS if (year, role, area) in groups]
@@ -243,8 +238,8 @@ def readme_fields(rows, chinese=False):
                 marker = (f'<a href="#{slug}-{year}"><img align="right" alt="{year} {heading}" '
                           f'src="assets/{slug}-{year}-{lang}.svg" height="22"></a>')
                 body.append(f'{legacy}<a id="{anchor}"></a>\n\n#### {marker}`{numbers[area]}` &nbsp;{headings[area]}')
-                table = [columns, '| --- | --- | --- |']
-                table.extend(paper_row(p) for p in groups[year, role, area])
+                table = [columns, '| --- | --- | --- | --- |']
+                table.extend(paper_row(p, role) for p in groups[year, role, area])
                 body.append('\n'.join(table))
 
             body.append(f'[↑ {top}](#index)')
@@ -261,6 +256,14 @@ def readme_fields(rows, chinese=False):
     return {'LANGUAGE': language, 'YEARS': '<br>\n'.join(shortcuts),
             'BROWSE': '按研究方向浏览' if chinese else 'Browse by research area',
             'CONTENTS': '\n'.join(nav), 'PAPERS': '\n\n'.join(body)}
+
+
+def flat_record(p):
+    """Keep the CSV and search index's name field a searchable string."""
+    if isinstance(p['name'], dict):
+        names = dict.fromkeys(p['name'][role] for role in ('B', 'M') if p['name'][role])
+        return dict(p, name=' / '.join(names))
+    return p
 
 
 def views(rows):
@@ -280,7 +283,8 @@ def views(rows):
     csv_out = io.StringIO()
     writer = csv.DictWriter(csv_out, fieldnames=FIELDS, lineterminator='\n')
     writer.writeheader()
-    for p in rows:
+    flat_rows = [flat_record(p) for p in rows]
+    for p in flat_rows:
         writer.writerow({k: ' | '.join(v) if isinstance(v, list) else v for k, v in p.items()})
     yield 'data/papers.csv', csv_out.getvalue()
     bib = '\n'.join(map(bibtex, rows))
@@ -300,7 +304,7 @@ def views(rows):
         yield page_name, template('readme.md.in', readme_fields(rows, chinese))
     fields = dict(START=START[:7].replace('-', '.'), END=END[:7].replace('-', '.'))
     areas = {area: zh for area, (_, zh, _) in AREAS.items()}
-    ordered = sorted(rows, key=lambda p: venue_year(p)[1], reverse=True)
+    ordered = sorted(flat_rows, key=lambda p: venue_year(p)[1], reverse=True)
     payload = json.dumps(dict(areas=areas, areaFor=AREA_FOR, learning=sorted(LEARNING), papers=ordered),
                          ensure_ascii=False, separators=(',', ':'))
     yield 'index.html', template('search.html.in', dict(PAYLOAD=payload.replace('<', '\\u003c'), **fields))

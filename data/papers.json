@@ -41,7 +41,10 @@
       "M"
     ],
     "topic": "law",
-    "name": "",
+    "name": {
+      "B": "",
+      "M": ""
+    },
     "summary": "将法律资源分配规则译为整数约束，检验方案是否合规且最优。",
     "resources": [],
     "venue": ""
@@ -280,7 +283,10 @@
       "D"
     ],
     "topic": "proof",
-    "name": "",
+    "name": {
+      "B": "",
+      "M": "PROOFPLANT"
+    },
     "summary": "按指定推理规则核验最短证明，生成无法绕过关键步骤的训练题。",
     "resources": [],
     "venue": ""
@@ -323,7 +329,7 @@
       "D"
     ],
     "topic": "application",
-    "name": "",
+    "name": "RuleForge",
     "summary": "将条款单独和合并交给裁判模型，训练它对同一违规行为给出一致判断。",
     "resources": [
       "https://github.com/princeton-polaris-lab/inconsistent-judges",
@@ -517,7 +523,10 @@
       "M"
     ],
     "topic": "induction",
-    "name": "ERIM",
+    "name": {
+      "B": "Rule-Centric MICL Dataset",
+      "M": "ERIM"
+    },
     "summary": "训练多模态模型从示例归纳隐含属性约束，再结合题中条件计数。",
     "resources": [],
     "venue": ""
@@ -542,7 +551,10 @@
       "M"
     ],
     "topic": "policy",
-    "name": "DeoGen",
+    "name": {
+      "B": "DeoGen",
+      "M": "DeoGen"
+    },
     "summary": "把政策转为决策树，沿完整和截断路径生成可裁决与信息不足的题目。",
     "resources": [],
     "venue": ""
@@ -584,7 +596,10 @@
       "M"
     ],
     "topic": "induction",
-    "name": "Bongard-Forge100k / RuleForge",
+    "name": {
+      "B": "Bongard-Forge100k",
+      "M": "RuleForge"
+    },
     "summary": "从图像正反例归纳合取条件，执行生成的场景程序检验规则是否满足。",
     "resources": [],
     "venue": ""
@@ -624,7 +639,7 @@
       "M"
     ],
     "topic": "induction",
-    "name": "CascadER",
+    "name": "Agentic Cascade Solver",
     "summary": "大模型从订单记录提出字段组合，经 SQL 验证后形成级联查表规则。",
     "resources": [
       "https://github.com/Fireblossom/CascadER"
@@ -946,7 +961,7 @@
       "M"
     ],
     "topic": "domain",
-    "name": "Cascade-Balanced Optimization",
+    "name": "CBO",
     "summary": "让模型为搜索词与商品选择适用的电商规则，再依据条文分步判定相关性。",
     "resources": [],
     "venue": ""
@@ -1017,7 +1032,7 @@
       "M"
     ],
     "topic": "law",
-    "name": "PercepLog-0",
+    "name": "PercepLog",
     "summary": "用后向推理追溯法条成立所需前提，让模型执行变量代换与合一。",
     "resources": [
       "https://github.com/HLR/PercepLog"
@@ -1064,7 +1079,10 @@
       "M"
     ],
     "topic": "domain",
-    "name": "",
+    "name": {
+      "B": "",
+      "M": "CAR-Joint-Review / CAR-Elicit-Route"
+    },
     "summary": "以形式逻辑核验金融新规下的答案，检验模型能否区分适用条款与干扰条款。",
     "resources": [],
     "venue": "FinNLP 2026"
@@ -1182,7 +1200,7 @@
       "D"
     ],
     "topic": "change",
-    "name": "Certo",
+    "name": "",
     "summary": "将候选动作单独编码，检验模型能否随规则变化改选动作。",
     "resources": [
       "https://github.com/AltSlate-Labs/certo-rules-or-reuse"
@@ -1235,7 +1253,7 @@
       "M"
     ],
     "topic": "induction",
-    "name": "",
+    "name": "CLIPPER",
     "summary": "让代码模型从标注样例逐条归纳分类规则，检验整套规则的预测误差。",
     "resources": [
       "https://github.com/Sylindril/CLIPPER"
@@ -1266,7 +1284,10 @@
       "D"
     ],
     "topic": "application",
-    "name": "RGDT-Bench",
+    "name": {
+      "B": "RGDT-Bench",
+      "M": "Warrant-RM"
+    },
     "summary": "逐项核对决策依据，用条件级标注训练奖励模型。",
     "resources": [],
     "venue": ""
@@ -1313,7 +1334,7 @@
       "D"
     ],
     "topic": "interactive",
-    "name": "WitnessBench / WitnessGym",
+    "name": "WitnessBench",
     "summary": "比较智能体自行发现与直接获知网格游戏规则时的表现，分离归纳和执行。",
     "resources": [
       "https://github.com/fleet-ai/witnessbench",
@@ -1337,7 +1358,7 @@
       "B"
     ],
     "topic": "law",
-    "name": "GRACE / CLeAR-4B",
+    "name": "GRACE",
     "summary": "基于加拿大联邦法律构造场景题，要求组合多项条文得出判断。",
     "resources": [],
     "venue": "NLLP 2026"
@@ -1423,7 +1444,7 @@
       "M"
     ],
     "topic": "clinical",
-    "name": "VERDICT (clinical trials)",
+    "name": "VERDICT",
     "summary": "将临床试验入选条件译为逻辑约束，用求解器判定资格并识别关键事实。",
     "resources": [
       "https://github.com/stanford-oval/clinical-trial-matching"
@@ -1570,7 +1591,10 @@
       "M"
     ],
     "topic": "application",
-    "name": "RuleWorld / DynaRule",
+    "name": {
+      "B": "RuleWorld",
+      "M": "DynaRule"
+    },
     "summary": "在每一步重新检索可用规则，比较单条、并行和多跳执行。",
     "resources": [
       "https://github.com/SharkSpicy-NLP/Beyond-Factual-Knowledge"
@@ -1616,7 +1640,10 @@
       "M"
     ],
     "topic": "application",
-    "name": "RuleMaze",
+    "name": {
+      "B": "RuleMaze",
+      "M": "DMP"
+    },
     "summary": "在迷宫中加入陌生的通行规则，检查模型规划的每一步能否通行。",
     "resources": [
       "https://github.com/oceanflowlab/RuleMaze"
@@ -1662,7 +1689,7 @@
       "M"
     ],
     "topic": "application",
-    "name": "Policy-as-Logic",
+    "name": "PaL",
     "summary": "模型从案例抽取事实，交给答案集求解器执行税务和行李条款。",
     "resources": [],
     "venue": ""
@@ -1687,7 +1714,10 @@
       "M"
     ],
     "topic": "domain",
-    "name": "GB/T-Bench",
+    "name": {
+      "B": "GB/T-Bench",
+      "M": "GB/T-Reviewer"
+    },
     "summary": "按国家标准编写规则构造文档错误，让模型定位违规措辞与跨节冲突。",
     "resources": [],
     "venue": ""
@@ -1782,7 +1812,10 @@
       "D"
     ],
     "topic": "defeasible",
-    "name": "Aethis Eligibility Module",
+    "name": {
+      "B": "",
+      "M": "Aethis Eligibility Module"
+    },
     "summary": "以资格审查测试嵌套例外，比较直接作答与求解器执行模型所写规则。",
     "resources": [
       "https://github.com/Aethis-ai/confidently-wrong-benchmark"
@@ -1883,7 +1916,10 @@
       "M"
     ],
     "topic": "defeasible",
-    "name": "NormWorlds-CF / MR-GRPO",
+    "name": {
+      "B": "NormWorlds-CF",
+      "M": "MR-GRPO"
+    },
     "summary": "成对修改规范和事实，按两次裁决应否一致给强化学习奖励。",
     "resources": [],
     "venue": ""
@@ -2065,7 +2101,7 @@
       "M"
     ],
     "topic": "law",
-    "name": "PolicyGuard (document review)",
+    "name": "PolicyGuard",
     "summary": "将保密协议审查条款拆成事实问题和关系规则，据文档证据判定合规性。",
     "resources": [],
     "venue": ""
@@ -2313,7 +2349,10 @@
       "D"
     ],
     "topic": "law",
-    "name": "NormBench / SG-DT",
+    "name": {
+      "B": "NormBench",
+      "M": "SG-DT"
+    },
     "summary": "把中英文法条解析成可追溯到原文的条件树，检查模型遗漏的嵌套例外。",
     "resources": [
       "https://github.com/AlexJJJChen/NormBench"
@@ -2340,7 +2379,10 @@
       "M"
     ],
     "topic": "policy",
-    "name": "COPAL",
+    "name": {
+      "B": "COPAL",
+      "M": "COPAL"
+    },
     "summary": "构造同时触发多条组织政策的请求，逐项检查回复应包含与应避免的内容。",
     "resources": [],
     "venue": "EMNLP 2026"
@@ -2501,7 +2543,10 @@
       "M"
     ],
     "topic": "law",
-    "name": "LexGuard",
+    "name": {
+      "B": "",
+      "M": "LexGuard"
+    },
     "summary": "改动案件关键或无关事实，借助求解器核验模型是否依据法条改变结论。",
     "resources": [],
     "venue": ""
@@ -2727,7 +2772,10 @@
       "M"
     ],
     "topic": "change",
-    "name": "PolicyBank",
+    "name": {
+      "B": "",
+      "M": "PolicyBank"
+    },
     "summary": "人为删改工具授权条款，让模型根据纠错反馈补全权限条件。",
     "resources": [],
     "venue": "COLM 2026"
@@ -2753,7 +2801,10 @@
       "M"
     ],
     "topic": "policy",
-    "name": "CompliBench",
+    "name": {
+      "B": "CompliBench",
+      "M": ""
+    },
     "summary": "在多轮客服对话中注入已知违规行为，训练模型定位违反的条款与轮次。",
     "resources": [
       "https://github.com/UCSB-NLP-Chang/CompliBench"
@@ -2826,7 +2877,10 @@
       "D"
     ],
     "topic": "interactive",
-    "name": "",
+    "name": {
+      "B": "",
+      "M": "Dual-Goal / Think-in-Opposites"
+    },
     "summary": "让模型猜测数字三元组的判定条件，再用反例提示缓解规则探索中的确认偏误。",
     "resources": [
       "https://github.com/ayushjhaveri/llm-confirmation-bias"
@@ -2989,7 +3043,10 @@
       "M"
     ],
     "topic": "domain",
-    "name": "FinRule-Bench",
+    "name": {
+      "B": "FinRule-Bench",
+      "M": ""
+    },
     "summary": "给定财务报表和会计原则，测试模型能否识别违规原则并定位多处错项。",
     "resources": [],
     "venue": ""
@@ -3033,7 +3090,7 @@
       "D"
     ],
     "topic": "proof",
-    "name": "Wason Selection Task",
+    "name": "",
     "summary": "用选卡任务检验模型能否找到违反条件规则的反例。",
     "resources": [
       "https://github.com/kmineshima/NeuBAROCO"
@@ -3092,7 +3149,10 @@
       "M"
     ],
     "topic": "domain",
-    "name": "DriveCombo / Rule2Scene",
+    "name": {
+      "B": "DriveCombo",
+      "M": "Rule2Scene Agent"
+    },
     "summary": "把交通规则转成动态道路场景，逐级测试多项规则同时适用和冲突时的判断。",
     "resources": [],
     "venue": "CVPR 2026"
@@ -3204,7 +3264,7 @@
       "M"
     ],
     "topic": "proof",
-    "name": "",
+    "name": "ARGOS",
     "summary": "大模型提出并评估缺失的常识蕴含规则，逐步补入求解器完成证明。",
     "resources": [],
     "venue": "ICLR 2026"
@@ -3334,7 +3394,7 @@
       "M"
     ],
     "topic": "clinical",
-    "name": "Logic Sketch Prompting",
+    "name": "LSP",
     "summary": "将用药条件拆成带类型的变量和确定性判断步骤，核对药理规则是否满足。",
     "resources": [],
     "venue": ""
@@ -3421,7 +3481,10 @@
       "M"
     ],
     "topic": "clinical",
-    "name": "",
+    "name": {
+      "B": "",
+      "M": ""
+    },
     "summary": "按重症评分指南和本地例外生成推导链，训练模型从临床指标计算评分。",
     "resources": [],
     "venue": "ML4H 2026"
@@ -3440,7 +3503,7 @@
       "M"
     ],
     "topic": "induction",
-    "name": "Chain-of-Rule / RuAE",
+    "name": "CoR / RuAE",
     "summary": "模型用树搜索从评分数据提炼判分规则，再学习如何按规则评价新答案。",
     "resources": [],
     "venue": ""
@@ -3578,7 +3641,10 @@
       "M"
     ],
     "topic": "law",
-    "name": "LPP / CLEAR",
+    "name": {
+      "B": "LPP",
+      "M": "CLEAR"
+    },
     "summary": "让模型提炼易混刑法条款的区别，再对照犯罪事实判定适用的具体款项。",
     "resources": [],
     "venue": "EMNLP Findings 2025"
@@ -3598,7 +3664,10 @@
       "M"
     ],
     "topic": "defeasible",
-    "name": "MultiLogicNMR / MultiLogicNMRer",
+    "name": {
+      "B": "MultiLogicNMR",
+      "M": "MultiLogicNMRer"
+    },
     "summary": "给定事实和默认规则，区分必然成立和仅在部分推法下成立的结论。",
     "resources": [
       "https://github.com/sysulic/MultiLogicNMRer"
@@ -3746,7 +3815,7 @@
       "M"
     ],
     "topic": "proof",
-    "name": "ActivationReasoning",
+    "name": "AR",
     "summary": "把模型激活映射为命题，再用用户给定的蕴含和合取等规则推出新概念。",
     "resources": [],
     "venue": "ICLR 2026"
@@ -3771,7 +3840,10 @@
       "M"
     ],
     "topic": "law",
-    "name": "LexChain",
+    "name": {
+      "B": "LexChain_eval",
+      "M": "LexChain"
+    },
     "summary": "从判例中识别适用法条，按行为、损害、因果和过错四要件认定侵权责任。",
     "resources": [
       "https://github.com/thunlp/LexChain"
@@ -3824,7 +3896,10 @@
       "M"
     ],
     "topic": "domain",
-    "name": "PricingLogic / CaR",
+    "name": {
+      "B": "PricingLogic",
+      "M": "CaR"
+    },
     "summary": "按旅客资格、票价和优惠叠加条件计算团费。",
     "resources": [
       "https://github.com/EIT-NLP/PricingLogic"
@@ -3853,7 +3928,10 @@
       "M"
     ],
     "topic": "policy",
-    "name": "CC-Gen / CAP-CPT",
+    "name": {
+      "B": "CC-Gen",
+      "M": "CAP-CPT"
+    },
     "summary": "按业务分支条件复杂度生成任务，分离条件条款并定向合成预训练数据。",
     "resources": [],
     "venue": "ACL 2026"
@@ -3875,7 +3953,10 @@
       "M"
     ],
     "topic": "application",
-    "name": "LogiNumSynth",
+    "name": {
+      "B": "LogiNumSynth",
+      "M": "LogiNumSynth"
+    },
     "summary": "将条件判断与算术组合成题，分别调节推理和计算难度。",
     "resources": [
       "https://github.com/nju-websoft/LogiNumSynth"
@@ -3898,7 +3979,10 @@
       "M"
     ],
     "topic": "proof",
-    "name": "",
+    "name": {
+      "B": "",
+      "M": "Hybrid Syllogistic Prover"
+    },
     "summary": "用扩展三段论分开考查两种操作，组合不同规则和反复使用同一规则。",
     "resources": [],
     "venue": "KR 2026"
@@ -4013,7 +4097,10 @@
       "D"
     ],
     "topic": "proof",
-    "name": "MuSLR / LogiCAM",
+    "name": {
+      "B": "MuSLR",
+      "M": "LogiCAM"
+    },
     "summary": "将三十五种原子规则组合成图文推理链，分模块核验跨模态规则应用。",
     "resources": [
       "https://github.com/Aiden0526/MuSLR",
@@ -4105,7 +4192,10 @@
       "M"
     ],
     "topic": "law",
-    "name": "Safety Compliance",
+    "name": {
+      "B": "",
+      "M": "Compliance Reasoner"
+    },
     "summary": "要求模型指出适用的欧盟法规，据此判断行为是否合规。",
     "resources": [],
     "venue": ""
@@ -4424,7 +4514,10 @@
       "M"
     ],
     "topic": "induction",
-    "name": "SLR-Bench / SLR",
+    "name": {
+      "B": "SLR-Bench",
+      "M": "SLR"
+    },
     "summary": "自动合成含关系、算术和递归条件的逻辑题，以可执行验证器训练规则归纳。",
     "resources": [
       "https://github.com/ml-research/ScalableLogicalReasoning"
@@ -4504,7 +4597,10 @@
       "D"
     ],
     "topic": "induction",
-    "name": "",
+    "name": {
+      "B": "",
+      "M": ""
+    },
     "summary": "隐藏棋类和牌局的合法行动或胜负条件，分析并干预模型归纳规则时的错误。",
     "resources": [],
     "venue": "NeurIPS 2025"
@@ -4530,7 +4626,10 @@
       "M"
     ],
     "topic": "domain",
-    "name": "HSE-Bench",
+    "name": {
+      "B": "HSE-Bench",
+      "M": "RoE"
+    },
     "summary": "在健康安全与环境合规案例中逐步评测争点识别、规则回忆、适用和结论。",
     "resources": [],
     "venue": ""
@@ -4738,7 +4837,10 @@
       "M"
     ],
     "topic": "policy",
-    "name": "ShieldAgent / ShieldAgent-Bench",
+    "name": {
+      "B": "ShieldAgent-Bench",
+      "M": "ShieldAgent"
+    },
     "summary": "将安全条款提取为按动作组织的概率规则，检索适用规则并核验智能体轨迹。",
     "resources": [],
     "venue": "ICML 2025"
@@ -4885,7 +4987,10 @@
       "M"
     ],
     "topic": "proof",
-    "name": "ProverQA / ProverGen",
+    "name": {
+      "B": "ProverQA",
+      "M": "ProverGen"
+    },
     "summary": "组合一阶逻辑规则与事实，生成逐步可核验的演绎题并用于微调。",
     "resources": [
       "https://github.com/opendatalab/ProverGen"
@@ -5299,7 +5404,10 @@
       "M"
     ],
     "topic": "application",
-    "name": "RuleRAG",
+    "name": {
+      "B": "RuleQA",
+      "M": "RuleRAG"
+    },
     "summary": "用同一组图谱关系规则引导文档检索与答案推导，并构建五套问答评测。",
     "resources": [
       "https://github.com/chenzhongwu20/RuleRAG_ICL_FT"
@@ -5325,7 +5433,10 @@
       "M"
     ],
     "topic": "proof",
-    "name": "MuseD",
+    "name": {
+      "B": "MuseD",
+      "M": "MuseD"
+    },
     "summary": "用三段论规则从结论逆向生成多步演绎题，并根据各步用法构造训练反馈。",
     "resources": [
       "https://github.com/zhangyipin/mused"
@@ -5362,7 +5473,10 @@
       "D"
     ],
     "topic": "proof",
-    "name": "P-FOLIO",
+    "name": {
+      "B": "P-FOLIO",
+      "M": ""
+    },
     "summary": "对人工书写的证明逐步标注推理规则，测试模型的规则识别并用于微调。",
     "resources": [
       "https://huggingface.co/datasets/yale-nlp/P-FOLIO"
@@ -5388,7 +5502,10 @@
       "M"
     ],
     "topic": "interactive",
-    "name": "Mars / Induction from Reflection",
+    "name": {
+      "B": "Mars",
+      "M": "IfR"
+    },
     "summary": "修改挖矿产出与合成配方，让智能体回顾交互轨迹归纳规则并规划行动。",
     "resources": [
       "https://github.com/XiaojuanTang/Mars"
@@ -5475,7 +5592,10 @@
       "M"
     ],
     "topic": "domain",
-    "name": "DriveReg",
+    "name": {
+      "B": "DriveReg Scenarios Dataset",
+      "M": "DriveReg"
+    },
     "summary": "针对三个城市的驾驶情境检索当地交规，再判断备选动作是否安全合规。",
     "resources": [
       "https://github.com/Vickycth/driving-with-regulation"
@@ -5505,7 +5625,10 @@
       "M"
     ],
     "topic": "law",
-    "name": "MALR",
+    "name": {
+      "B": "",
+      "M": "MALR"
+    },
     "summary": "将罪名规定拆成主体、主观、客体与行为四方面，结合案情辨别易混罪名。",
     "resources": [
       "https://github.com/yuanwk99/MALR"
@@ -5532,7 +5655,7 @@
       "M"
     ],
     "topic": "proof",
-    "name": "Logic-of-Thought",
+    "name": "LoT",
     "summary": "将抽取的蕴含关系按逆否律和传递律扩展，再写回上下文辅助推理。",
     "resources": [
       "https://github.com/HEA1OR/lot"
@@ -5602,7 +5725,7 @@
       "M"
     ],
     "topic": "proof",
-    "name": "Symbolic Working Memory",
+    "name": "WM-Neurosymbolic",
     "summary": "将规则和事实存入工作记忆，每推一步就写回新事实，供下一步匹配。",
     "resources": [
       "https://github.com/SiyuanWangw/RuleApplication"
@@ -5627,7 +5750,10 @@
       "M"
     ],
     "topic": "interactive",
-    "name": "RULEARN / IDEA",
+    "name": {
+      "B": "RULEARN",
+      "M": "IDEA"
+    },
     "summary": "让智能体在交互谜题中猜测物品与密码的对应规则，经行动验证和修订后解题。",
     "resources": [
       "https://github.com/KaiyuHe998/RULEARN_IDEA"
@@ -5703,7 +5829,10 @@
       "M"
     ],
     "topic": "application",
-    "name": "RuleBench / IRFT",
+    "name": {
+      "B": "RuleBench",
+      "M": "IRFT"
+    },
     "summary": "改变条件规则的数量和写法，考查模型能否从给定事实推出新结论。",
     "resources": [
       "https://gitee.com/forangel2014/llm-rule-following-code"
@@ -5729,7 +5858,10 @@
       "M"
     ],
     "topic": "proof",
-    "name": "KnowReason / Chain-of-Knowledge",
+    "name": {
+      "B": "KnowReason",
+      "M": "CoK"
+    },
     "summary": "按图谱关系组合规则构造推理链，训练模型通过试错泛化到未见规则。",
     "resources": [],
     "venue": ""
