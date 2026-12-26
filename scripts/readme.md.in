@@ -1,87 +1,36 @@
 # Awesome LLM Rule Reasoning [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-A collection of **benchmarks, datasets, methods and studies** on how large language models apply, discover, verify and revise rules.
+[规则推理](docs/reasoning.md)收录 @@CORE@@ 篇关于大模型如何应用和检验规则的论文。[规则归纳](docs/induction.md)另列 @@INDUCTION@@ 篇，关注模型如何从样例中发现规则。
 
-**大语言模型规则推理** · @@N@@ 篇论文 · @@START@@ 至 @@END@@ · 最新命中 @@LATEST@@ · @@RES@@ 篇附作者资源
+[**推理基准**](docs/benchmarks.md) · [**推理方法**](docs/methods.md) · [实验分析](docs/analysis.md) · [全部论文](docs/all.md)
 
-[**All papers ↓**](docs/all.md) · [**Benchmarks (@@B@@)**](docs/benchmarks.md) · [**Methods (@@M@@)**](docs/methods.md) · [Diagnostics (@@D@@)](docs/diagnostics.md) · [Surveys (@@S@@)](docs/surveys.md)
+## 代表性基准
 
-[中文选题导读](GUIDE.md) · [离线检索 / Offline search](index.html) · [BibTeX](data/papers.bib) · [CSV](data/papers.csv) · [JSON](data/papers.json) · [Contribute](CONTRIBUTING.md)
+| 论文 | 任务 | 资源 |
+| --- | --- | --- |
+@@P2612_38322@@ CRRBench | 按审查条款和豁免条件判断合同风险
+@@P2610_19698@@ RuleTrek | 跨文件找齐事实，选出适用条款并完成推断
+@@P2608_30413@@ DeReLab | 新证据出现后，判断哪些结论需要撤回
+@@P2608_26832@@ RuleWeaver | 同时核对答案和用到的规则
+@@P2604_04443@@ DeonticBench | 根据税务、航空、移民和住房规定处理个案
+@@P2510_12409@@ PricingLogic | 计算多种优惠相互影响时的旅游团费
+@@P2412_08972@@ RuleArena | 查手册算行李费、核税或判断 NBA 交易能否成立
+@@P2410_06526@@ KOR-Bench | 学习陌生规则并当场解题
+@@P2408_15778@@ LogicGame | 执行给定步骤，或按游戏规则自行规划
 
-**Start here** · [Rule learning survey](https://doi.org/10.3724/2096-7004.di.2025.0161) · [Logical reasoning survey](https://arxiv.org/abs/2502.09100) · [Hypothesis discovery survey](https://arxiv.org/abs/2505.21935) · [Earlier foundations](FOUNDATIONS.md)
+## 方法与代码
 
-Each paper appears once in the [full list](#paper-list-by-topic). The role tags can overlap. Dates use early public records, usually the arXiv v1 submission date. Venue years may differ. See [coverage and caveats](METHODOLOGY.md).
+| 论文 | 做法 | 资源 |
+| --- | --- | --- |
+@@P2608_22753@@ DynaRule | 每推一步，重新选取这一步所需的规则
+@@P2606_05009@@ DAR | 把法规作为文件交给模型，允许按需查阅和计算
+@@P2510_12409@@ CaR | 将计价规则编成程序，再填入每笔订单的参数
+@@P2506_08672@@ RuleReasoner | 根据各类规则题的训练表现调整抽题比例
+@@P2411_03349@@ RuAG | 从历史数据中挖掘逻辑规则，写进提示供模型使用
+@@P2408_13654@@ Symbolic Working Memory | 每推出一条新事实，就将它写回工作记忆
 
-## Table of Contents
+---
 
-- [Featured Methods with Code](#featured-methods-with-code)
-- [Recommended Benchmarks](#recommended-benchmarks)
-- [Recent Research by Venue](#recent-research-by-venue)
-- [Paper Tree](#paper-tree) · [Timeline](#timeline)
-- [Dataset Comparison](#dataset-comparison)
-- [Paper List by Topic](#paper-list-by-topic)
-- [Contributing and Citation](#contributing-and-citation)
+[按年份浏览](docs/all.md)　[2026](docs/all.md#2026) · [2025](docs/all.md#2025) · [2024](docs/all.md#2024)
 
-## Featured Methods with Code
-
-Representative implementations across retrieval, formalization, symbolic execution, verification, induction and training. The papers use different test sets and budgets. Star badges show how many GitHub users starred each repository.
-
-@@METHODS@@
-
-[All @@M@@ method papers with Chinese notes →](docs/methods.md) · [↑ Contents](#table-of-contents)
-
-## Recommended Benchmarks
-
-Use the tables to choose a task by the kind of rule the model has to handle. A dash means no verified project link was available in this snapshot.
-
-@@BENCHMARKS@@
-
-[All @@B@@ benchmark and dataset papers →](docs/benchmarks.md) · [Compare dataset sizes](#dataset-comparison) · [↑ Contents](#table-of-contents)
-
-## Recent Research by Venue
-
-**@@PUBLISHED@@ papers with a publication or conference record.** Venues with at least five entries are shown here. [Browse all venues and workshops →](docs/venues.md) Main tracks, Findings, workshops and shared tasks have separate labels. Other papers are included in the [reverse chronological list](docs/all.md) and [topic index](#paper-list-by-topic). An arXiv label means we have yet to verify a separate publication record.
-
-@@VENUES@@
-
-## Paper Tree
-
-[![Four branches of LLM rule reasoning with 13 primary topics and paper counts](assets/paper-tree.svg)](assets/paper-tree.svg)
-
-Each paper has one primary topic. The examples illustrate the research question in each branch.
-
-## Timeline
-
-[![Research questions from rule updates in December 2026 back to unfamiliar rule application in 2024](assets/timeline.svg)](assets/timeline.svg)
-
-[2026](docs/all.md#2026) · [2025](docs/all.md#2025) · [2024](docs/all.md#2024) · [↑ Contents](#table-of-contents)
-
-## Dataset Comparison
-
-The units matter. A condition-level annotation, a test problem and a contract paired with one rule count different things. Follow the dataset name to the paper for split definitions and version details.
-
-@@DATASETS@@
-
-## Paper List by Topic
-
-**B** benchmark or dataset · **M** method · **D** diagnostic study · **S** survey. Within each topic, papers run newest to oldest. Month-only dates come after day-level entries for that month.
-
-@@LINKS@@
-
-| 主题与中文简介 | 论文 | B | M | D | S |
-| --- | ---: | ---: | ---: | ---: | ---: |
-@@TOPICS@@
-
-[SemEval 2026 Task 11](docs/shared-task.md) includes @@SHARED@@ papers on a shared evaluation. Counts refer to papers, so a benchmark used by multiple teams does not imply multiple independent datasets.
-
-@@LISTS@@
-
-## Contributing and Citation
-
-Corrections and missing papers are welcome. Please include the primary source and any author-maintained code or data. See [contribution instructions](CONTRIBUTING.md) and [selection criteria](METHODOLOGY.md).
-
-To cite an individual study, import the [BibTeX file](data/papers.bib) and check the final publication record. The bibliography includes preprints.
-
-The structure draws on [M-3LAB’s Awesome Industrial Anomaly Detection](https://github.com/M-3LAB/awesome-industrial-anomaly-detection), [Awesome LLM Reasoning](https://github.com/atfortes/awesome-llm-reasoning) and [Awesome LLM Reasoning with NeSy](https://github.com/NJUAgent/Awesome-LLM-Reasoning-with-NeSy). The diagrams and Chinese notes were created for this collection.
-
-[↑ Contents](#table-of-contents)
+[离线检索](index.html) · [BibTeX](data/papers.bib) · [CSV](data/papers.csv) · [补充论文](CONTRIBUTING.md)
