@@ -29,7 +29,7 @@ input[type=checkbox]{width:16px;height:16px;accent-color:var(--teal)}
 .controls button{border:0;padding:4px 0 4px 15px;color:var(--teal);background:none;font-size:14px}
 #counter{font-size:15px;font-weight:600}
 article{display:grid;grid-template-columns:90px minmax(0,1fr);gap:13px;background:var(--white);padding:19px 0;border-bottom:1px solid #dce5e0}
-.date{font-size:14px;font-weight:650}.source{font-size:12px;color:var(--muted);margin-top:2px}
+.date{font-size:14px;font-weight:650;overflow-wrap:anywhere}.source{font-size:12px;color:var(--muted);margin-top:2px}
 h2{font-size:19px;line-height:1.4;margin:0 0 5px;letter-spacing:-.012em}h2 a{color:var(--navy)}
 p{margin:7px 0 10px}article p{font-size:15px;line-height:1.65}
 article a,article p,details{min-width:0;overflow-wrap:anywhere}
@@ -51,8 +51,8 @@ label{margin-left:0}.inputs select{font-size:14px;padding:9px}.filters{padding:1
 <section class="filters" aria-label="筛选条件">
 <div class="inputs">
 <input id="query" type="search" placeholder="搜索论文、作者、会议或编号" aria-label="搜索" autocomplete="off">
-<select id="topic" aria-label="主题"><option value="main">规则推理</option><option value="induced">规则归纳</option><option value="">所有论文</option></select>
-<select id="year" aria-label="年份"><option value="">所有年份</option></select></div>
+<select id="topic" aria-label="研究方向"><option value="main">规则推理</option><option value="induced">规则归纳</option><option value="">所有论文</option></select>
+<select id="year" aria-label="发表年份"><option value="">所有年份</option></select></div>
 <div class="tabs" id="tabs"><label><input type="checkbox" id="resources">有配套资源</label></div>
 </section>
 <div class="controls"><span id="counter" role="status"></span><button id="reset">清除筛选</button></div>
@@ -64,17 +64,18 @@ label{margin-left:0}.inputs select{font-size:14px;padding:9px}.filters{padding:1
 <script>
 'use strict';
 const $=id=>document.getElementById(id);
-const {topics,papers,learning}=JSON.parse($('dataset').textContent);
+const {areas,areaFor,papers,learning}=JSON.parse($('dataset').textContent);
 const roles={B:'基准',M:'方法',D:'分析',S:'综述'};
+const yearOf=p=>p.venue?p.venue.slice(-4):p.date.slice(0,4);
 const clean=s=>s.normalize('NFKC').toLowerCase().replace(/[-–—_.]/g,'');
-const corpus=papers.map(p=>clean([p.date,p.title,p.venue,...p.authors,p.name,topics[p.topic],p.summary,p.paper,p.other_version,...p.resources].join(' ')));
+const corpus=papers.map(p=>clean([p.date,p.title,p.venue,...p.authors,p.name,areas[areaFor[p.topic]],p.summary,p.paper,p.other_version,...p.resources].join(' ')));
 let role='',page=0;
 const size=24;
 const create=(tag,t,c)=>{const e=document.createElement(tag);if(t)e.textContent=t;if(c)e.className=c;return e};
 function anchor(url,t){const a=create('a',t);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
-function card(p,i,visible){
+function card(p){
  const article=create('article'),left=create('div'),body=create('div');
- if(!i||p.date.slice(0,7)!==visible[i-1].date.slice(0,7))left.append(create('div',p.date.slice(0,7),'date'));
+ left.append(create('div',p.venue||'arXiv '+yearOf(p),'date'));
  const title=create('h2');title.append(anchor(p.paper,p.title));
  body.append(title,create('p',p.summary));
 
@@ -97,9 +98,9 @@ function render(){
  function matches(p){
   if(selection==='main')return !learning.includes(p.topic);
   if(selection==='induced')return learning.includes(p.topic);
-  return !selection||p.topic===selection
+  return !selection||areaFor[p.topic]===selection
  }
- const base=papers.filter((p,i)=>(!$('resources').checked||p.resources.length)&&matches(p)&&p.date.startsWith($('year').value)&&words.every(w=>corpus[i].includes(w)));
+ const base=papers.filter((p,i)=>(!$('resources').checked||p.resources.length)&&matches(p)&&(!$('year').value||yearOf(p)===$('year').value)&&words.every(w=>corpus[i].includes(w)));
  for(const btn of $('tabs').querySelectorAll('button')){
   const code=btn.dataset.key;
   btn.hidden=!!code&&code!==role&&!base.some(p=>p.roles.includes(code));
@@ -115,13 +116,10 @@ function render(){
  $('prev').disabled=page===0;$('next').disabled=page+1>=pages
 }
 function refresh(){page=0;render()}
-const subtopics=create('optgroup');subtopics.label='细分主题';
-for(const [id,title] of Object.entries(topics))subtopics.append(new Option(title,id));
+const subtopics=create('optgroup');subtopics.label='研究方向';
+for(const [id,title] of Object.entries(areas))subtopics.append(new Option(title,id));
 $('topic').add(subtopics);
-$('topic').addEventListener('input',()=>{
- role=''
-});
-for(const y of new Set(papers.map(p=>p.date.slice(0,4))))$('year').add(new Option(y,y));
+for(const y of new Set(papers.map(yearOf)))$('year').add(new Option(y,y));
 for(const code of ['',...Object.keys(roles).filter(r=>papers.some(p=>p.roles.includes(r)))]){
  const button=create('button');button.dataset.key=code;button.onclick=()=>{role=code;refresh()};
  $('tabs').insertBefore(button,$('tabs').querySelector('label'))

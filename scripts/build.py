@@ -11,19 +11,21 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 START, END = '2024-06-26', '2026-12-26'
-TOPICS = {
-    'application': '规则执行',
-    'proof': '逻辑演绎',
-    'change': '规则更新',
-    'defeasible': '例外与冲突',
-    'policy': '政策与流程',
-    'law': '法律与合同',
-    'domain': '行业规则',
-    'induction': '规则归纳',
-    'kg': '图谱规则归纳',
+# A research area groups related topics without discarding the finer subject tags.
+AREAS = {
+    'application': ('Rule Application & Composition', '规则应用与组合', ('application',)),
+    'proof': ('Deduction & Proofs', '逻辑演绎与证明', ('proof',)),
+    'revision': ('Exceptions & Rule Updates', '例外与规则更新', ('defeasible', 'change')),
+    'policy': ('Agents & Policy Compliance', '智能体与政策合规', ('policy',)),
+    'law': ('Law & Regulation', '法律与监管', ('law',)),
+    'clinical': ('Clinical Guidelines', '临床指南与资格判断', ('clinical',)),
+    'domain': ('Business Rules & Technical Standards', '业务规则与技术标准', ('domain',)),
+    'induction': ('Rule Induction from Data', '从数据归纳规则', ('induction', 'kg')),
+    'interactive': ('Interactive Rule Discovery', '交互式规则发现', ('interactive',)),
 }
+AREA_FOR = {topic: area for area, (_, _, topics) in AREAS.items() for topic in topics}
+LEARNING = {topic for topic, area in AREA_FOR.items() if area in ('induction', 'interactive')}
 ROLES = {'B': '基准', 'M': '方法', 'D': '分析', 'S': '综述'}
-LEARNING = {'induction', 'kg'}
 FIELDS = 'date date_source title authors paper other_version roles topic name summary resources venue'.split()
 
 
@@ -37,7 +39,7 @@ def validate(papers):
         when = p['date']
         require(len(when) in (7, 10) and START <= when <= END, 'date')
         date.fromisoformat(when + ('-01' if len(when) == 7 else ''))
-        require(p['topic'] in TOPICS, 'topic')
+        require(p['topic'] in AREA_FOR, 'topic')
         if p['venue'] and 'arxiv.org' in p['paper']:
             require(p['other_version'], 'venue source')
         require(isinstance(p['roles'], list) and len(set(p['roles'])) == len(p['roles'])
@@ -156,36 +158,49 @@ def readme_fields(rows, chinese=False):
     language = ('[English](README.md) · **简体中文** · [中文导读](docs/all.md)'
                 if chinese else '**English** · [简体中文](README.zh-CN.md)')
     columns = '| 论文 | 发表会议或期刊 | 代码 |' if chinese else '| Paper | Venue | Code |'
-    categories = [
-        ('benchmarks', 'Benchmarks', '推理基准', False, 'B'),
-        ('methods', 'Methods', '推理方法', False, 'M'),
-        ('induction-benchmarks', 'Rule Induction Benchmarks', '规则归纳基准', True, 'B'),
-        ('induction-methods', 'Rule Induction Methods', '规则归纳方法', True, 'M'),
-    ]
+    roles = {'B': 'benchmarks', 'M': 'methods'}
     groups = {}
     for p in rows:
         year = venue_year(p)[1]
-        for key, _, _, learning, role in categories:
-            if (p['topic'] in LEARNING) == learning and role in p['roles']:
-                groups.setdefault(year, {}).setdefault(key, []).append(p)
+        area = AREA_FOR[p['topic']]
+        for role in roles:
+            if role in p['roles']:
+                groups.setdefault((year, role, area), []).append(p)
 
-    navigation, body = [], []
-    for year in sorted(groups, reverse=True):
-        links = []
+    years = sorted({key[0] for key in groups}, reverse=True)
+    headings = {area: zh if chinese else en for area, (en, zh, _) in AREAS.items()}
+    nav = ['| 研究方向 | 基准 | 方法 |' if chinese else '| Research Area | Benchmarks | Methods |',
+           '| --- | --- | --- |']
+    body = []
+    anchors = {}
+    for year in years:
         body.append(f'## {year}')
-        for key, en, zh, _, _ in categories:
-            if key not in groups[year]:
+        for role, slug in roles.items():
+            selected = [area for area in AREAS if (year, role, area) in groups]
+            if not selected:
                 continue
-            heading = zh if chinese else en
-            anchor = f'{key}-{year}'
-            links.append(f'[{heading}](#{anchor})')
-            body.append(f'<a id="{anchor}"></a>\n\n### {heading}')
-            table = [columns, '| --- | --- | --- |']
-            table.extend(paper_row(p) for p in groups[year][key])
-            body.append('\n'.join(table))
-        navigation.append(f"**[{year}](#{year})**　" + ' · '.join(links))
-    return {'LANGUAGE': language, 'CONTENTS': '<br>\n'.join(navigation),
-            'PAPERS': '\n\n'.join(body)}
+            heading = ROLES[role] if chinese else slug.title()
+            body.append(f'<a id="{slug}-{year}"></a>\n\n### {heading}')
+            first_induction = next((a for a in selected if a in ('induction', 'interactive')), None)
+            for area in selected:
+                anchor = f'{slug}-{year}-{area}'
+                anchors[year, role, area] = anchor
+                # Keep the original links to the rule induction sections working.
+                legacy = f'<a id="induction-{slug}-{year}"></a>\n' if area == first_induction else ''
+                body.append(f'{legacy}<a id="{anchor}"></a>\n\n#### {headings[area]}')
+                table = [columns, '| --- | --- | --- |']
+                table.extend(paper_row(p) for p in groups[year, role, area])
+                body.append('\n'.join(table))
+
+    for area, heading in headings.items():
+        cells = []
+        for role in roles:
+            links = [f'[{y}](#{anchors[y, role, area]})'
+                     for y in years if (y, role, area) in anchors]
+            cells.append(' · '.join(links) or '—')
+        if any(cell != '—' for cell in cells):
+            nav.append(f"| {heading} | {' | '.join(cells)} |")
+    return {'LANGUAGE': language, 'CONTENTS': '\n'.join(nav), 'PAPERS': '\n\n'.join(body)}
 
 
 def views(rows):
@@ -223,7 +238,10 @@ def views(rows):
     for page_name, chinese in [('README.md', False), ('README.zh-CN.md', True)]:
         yield page_name, template('readme.md.in', readme_fields(rows, chinese))
     fields = dict(START=START[:7].replace('-', '.'), END=END[:7].replace('-', '.'))
-    payload = json.dumps(dict(topics=TOPICS, learning=sorted(LEARNING), papers=rows), ensure_ascii=False, separators=(',', ':'))
+    areas = {area: zh for area, (_, zh, _) in AREAS.items()}
+    ordered = sorted(rows, key=lambda p: venue_year(p)[1], reverse=True)
+    payload = json.dumps(dict(areas=areas, areaFor=AREA_FOR, learning=sorted(LEARNING), papers=ordered),
+                         ensure_ascii=False, separators=(',', ':'))
     yield 'index.html', template('search.html.in', dict(PAYLOAD=payload.replace('<', '\\u003c'), **fields))
 
 
