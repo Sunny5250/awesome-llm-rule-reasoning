@@ -1,28 +1,41 @@
 # Awesome LLM Rule Reasoning [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
+<a id="index"></a>
+
 **English** · [简体中文](README.zh-CN.md)
+
+**[2026](#2026)**　[Benchmarks](#benchmarks-2026)　·　[Methods](#methods-2026)<br>
+**[2025](#2025)**　[Benchmarks](#benchmarks-2025)　·　[Methods](#methods-2025)<br>
+**[2024](#2024)**　[Benchmarks](#benchmarks-2024)　·　[Methods](#methods-2024)
+
+<details>
+<summary><strong>Browse by research area</strong></summary>
 
 | Research Area | Benchmarks | Methods |
 | --- | --- | --- |
-| Rule Application & Composition | [2026](#benchmarks-2026-application) · [2025](#benchmarks-2025-application) · [2024](#benchmarks-2024-application) | [2026](#methods-2026-application) · [2025](#methods-2025-application) · [2024](#methods-2024-application) |
-| Deduction & Proofs | [2026](#benchmarks-2026-proof) · [2025](#benchmarks-2025-proof) · [2024](#benchmarks-2024-proof) | [2026](#methods-2026-proof) · [2025](#methods-2025-proof) · [2024](#methods-2024-proof) |
-| Exceptions & Rule Updates | [2026](#benchmarks-2026-revision) · [2025](#benchmarks-2025-revision) · [2024](#benchmarks-2024-revision) | [2026](#methods-2026-revision) · [2025](#methods-2025-revision) |
-| Agents & Policy Compliance | [2026](#benchmarks-2026-policy) · [2025](#benchmarks-2025-policy) | [2026](#methods-2026-policy) · [2025](#methods-2025-policy) |
-| Law & Regulation | [2026](#benchmarks-2026-law) · [2025](#benchmarks-2025-law) · [2024](#benchmarks-2024-law) | [2026](#methods-2026-law) · [2025](#methods-2025-law) · [2024](#methods-2024-law) |
-| Clinical Guidelines | [2026](#benchmarks-2026-clinical) · [2025](#benchmarks-2025-clinical) | [2026](#methods-2026-clinical) · [2025](#methods-2025-clinical) |
-| Business Rules & Technical Standards | [2026](#benchmarks-2026-domain) · [2025](#benchmarks-2025-domain) | [2026](#methods-2026-domain) · [2025](#methods-2025-domain) |
-| Rule Induction from Data | [2026](#benchmarks-2026-induction) · [2025](#benchmarks-2025-induction) | [2026](#methods-2026-induction) · [2025](#methods-2025-induction) · [2024](#methods-2024-induction) |
-| Interactive Rule Discovery | [2026](#benchmarks-2026-interactive) · [2025](#benchmarks-2025-interactive) · [2024](#benchmarks-2024-interactive) | [2026](#methods-2026-interactive) · [2025](#methods-2025-interactive) · [2024](#methods-2024-interactive) |
+| `01` Rule Application & Composition | [2026](#benchmarks-2026-application) · [2025](#benchmarks-2025-application) · [2024](#benchmarks-2024-application) | [2026](#methods-2026-application) · [2025](#methods-2025-application) · [2024](#methods-2024-application) |
+| `02` Deduction & Proofs | [2026](#benchmarks-2026-proof) · [2025](#benchmarks-2025-proof) · [2024](#benchmarks-2024-proof) | [2026](#methods-2026-proof) · [2025](#methods-2025-proof) · [2024](#methods-2024-proof) |
+| `03` Exceptions & Rule Updates | [2026](#benchmarks-2026-revision) · [2025](#benchmarks-2025-revision) · [2024](#benchmarks-2024-revision) | [2026](#methods-2026-revision) · [2025](#methods-2025-revision) |
+| `04` Agents & Policy Compliance | [2026](#benchmarks-2026-policy) · [2025](#benchmarks-2025-policy) | [2026](#methods-2026-policy) · [2025](#methods-2025-policy) |
+| `05` Law & Regulation | [2026](#benchmarks-2026-law) · [2025](#benchmarks-2025-law) · [2024](#benchmarks-2024-law) | [2026](#methods-2026-law) · [2025](#methods-2025-law) · [2024](#methods-2024-law) |
+| `06` Clinical Guidelines | [2026](#benchmarks-2026-clinical) · [2025](#benchmarks-2025-clinical) | [2026](#methods-2026-clinical) · [2025](#methods-2025-clinical) |
+| `07` Business Rules & Technical Standards | [2026](#benchmarks-2026-domain) · [2025](#benchmarks-2025-domain) | [2026](#methods-2026-domain) · [2025](#methods-2025-domain) |
+| `08` Rule Induction from Data | [2026](#benchmarks-2026-induction) · [2025](#benchmarks-2025-induction) | [2026](#methods-2026-induction) · [2025](#methods-2025-induction) · [2024](#methods-2024-induction) |
+| `09` Interactive Rule Discovery | [2026](#benchmarks-2026-interactive) · [2025](#benchmarks-2025-interactive) · [2024](#benchmarks-2024-interactive) | [2026](#methods-2026-interactive) · [2025](#methods-2025-interactive) · [2024](#methods-2024-interactive) |
 
-## 2026
+</details>
+
+<a id="2026"></a>
+
+## ![2026](assets/year-2026.svg)
 
 <a id="benchmarks-2026"></a>
 
-### Benchmarks
+### <img src="assets/benchmarks.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;Benchmarks
 
 <a id="benchmarks-2026-application"></a>
 
-#### Rule Application & Composition
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 Benchmarks" src="assets/benchmarks-2026-en.svg" height="22"></a>`01` &nbsp;Rule Application & Composition
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -39,7 +52,7 @@
 
 <a id="benchmarks-2026-proof"></a>
 
-#### Deduction & Proofs
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 Benchmarks" src="assets/benchmarks-2026-en.svg" height="22"></a>`02` &nbsp;Deduction & Proofs
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -56,7 +69,7 @@
 
 <a id="benchmarks-2026-revision"></a>
 
-#### Exceptions & Rule Updates
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 Benchmarks" src="assets/benchmarks-2026-en.svg" height="22"></a>`03` &nbsp;Exceptions & Rule Updates
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -72,7 +85,7 @@
 
 <a id="benchmarks-2026-policy"></a>
 
-#### Agents & Policy Compliance
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 Benchmarks" src="assets/benchmarks-2026-en.svg" height="22"></a>`04` &nbsp;Agents & Policy Compliance
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -90,7 +103,7 @@
 
 <a id="benchmarks-2026-law"></a>
 
-#### Law & Regulation
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 Benchmarks" src="assets/benchmarks-2026-en.svg" height="22"></a>`05` &nbsp;Law & Regulation
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -109,7 +122,7 @@
 
 <a id="benchmarks-2026-clinical"></a>
 
-#### Clinical Guidelines
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 Benchmarks" src="assets/benchmarks-2026-en.svg" height="22"></a>`06` &nbsp;Clinical Guidelines
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -119,7 +132,7 @@
 
 <a id="benchmarks-2026-domain"></a>
 
-#### Business Rules & Technical Standards
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 Benchmarks" src="assets/benchmarks-2026-en.svg" height="22"></a>`07` &nbsp;Business Rules & Technical Standards
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -135,7 +148,7 @@
 <a id="induction-benchmarks-2026"></a>
 <a id="benchmarks-2026-induction"></a>
 
-#### Rule Induction from Data
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 Benchmarks" src="assets/benchmarks-2026-en.svg" height="22"></a>`08` &nbsp;Rule Induction from Data
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -147,7 +160,7 @@
 
 <a id="benchmarks-2026-interactive"></a>
 
-#### Interactive Rule Discovery
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 Benchmarks" src="assets/benchmarks-2026-en.svg" height="22"></a>`09` &nbsp;Interactive Rule Discovery
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -158,13 +171,15 @@
 | [HERO'S JOURNEY: Testing Complex Rule Induction with Text Games](https://arxiv.org/abs/2606.02556) | arXiv | [GitHub](https://github.com/asherz720/HerosJourney) |
 | [Failing to Falsify: Evaluating and Mitigating Confirmation Bias in Language Models](https://arxiv.org/abs/2604.02485) | [NeurIPS](https://neurips.cc/virtual/2026/poster/152161) | [GitHub](https://github.com/ayushjhaveri/llm-confirmation-bias) |
 
+[↑ Back to index](#index)
+
 <a id="methods-2026"></a>
 
-### Methods
+### <img src="assets/methods.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;Methods
 
 <a id="methods-2026-application"></a>
 
-#### Rule Application & Composition
+#### <a href="#methods-2026"><img align="right" alt="2026 Methods" src="assets/methods-2026-en.svg" height="22"></a>`01` &nbsp;Rule Application & Composition
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -181,7 +196,7 @@
 
 <a id="methods-2026-proof"></a>
 
-#### Deduction & Proofs
+#### <a href="#methods-2026"><img align="right" alt="2026 Methods" src="assets/methods-2026-en.svg" height="22"></a>`02` &nbsp;Deduction & Proofs
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -205,7 +220,7 @@
 
 <a id="methods-2026-revision"></a>
 
-#### Exceptions & Rule Updates
+#### <a href="#methods-2026"><img align="right" alt="2026 Methods" src="assets/methods-2026-en.svg" height="22"></a>`03` &nbsp;Exceptions & Rule Updates
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -218,7 +233,7 @@
 
 <a id="methods-2026-policy"></a>
 
-#### Agents & Policy Compliance
+#### <a href="#methods-2026"><img align="right" alt="2026 Methods" src="assets/methods-2026-en.svg" height="22"></a>`04` &nbsp;Agents & Policy Compliance
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -241,7 +256,7 @@
 
 <a id="methods-2026-law"></a>
 
-#### Law & Regulation
+#### <a href="#methods-2026"><img align="right" alt="2026 Methods" src="assets/methods-2026-en.svg" height="22"></a>`05` &nbsp;Law & Regulation
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -259,7 +274,7 @@
 
 <a id="methods-2026-clinical"></a>
 
-#### Clinical Guidelines
+#### <a href="#methods-2026"><img align="right" alt="2026 Methods" src="assets/methods-2026-en.svg" height="22"></a>`06` &nbsp;Clinical Guidelines
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -274,7 +289,7 @@
 
 <a id="methods-2026-domain"></a>
 
-#### Business Rules & Technical Standards
+#### <a href="#methods-2026"><img align="right" alt="2026 Methods" src="assets/methods-2026-en.svg" height="22"></a>`07` &nbsp;Business Rules & Technical Standards
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -295,7 +310,7 @@
 <a id="induction-methods-2026"></a>
 <a id="methods-2026-induction"></a>
 
-#### Rule Induction from Data
+#### <a href="#methods-2026"><img align="right" alt="2026 Methods" src="assets/methods-2026-en.svg" height="22"></a>`08` &nbsp;Rule Induction from Data
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -323,7 +338,7 @@
 
 <a id="methods-2026-interactive"></a>
 
-#### Interactive Rule Discovery
+#### <a href="#methods-2026"><img align="right" alt="2026 Methods" src="assets/methods-2026-en.svg" height="22"></a>`09` &nbsp;Interactive Rule Discovery
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -331,15 +346,19 @@
 | [Failing to Falsify: Evaluating and Mitigating Confirmation Bias in Language Models](https://arxiv.org/abs/2604.02485) | [NeurIPS](https://neurips.cc/virtual/2026/poster/152161) | [GitHub](https://github.com/ayushjhaveri/llm-confirmation-bias) |
 | [RIMRULE: Improving Tool-Using Language Agents via MDL-Guided Rule Learning](https://arxiv.org/abs/2601.00086) | [ACL](https://aclanthology.org/2026.acl-long.1599/) | — |
 
-## 2025
+[↑ Back to index](#index)
+
+<a id="2025"></a>
+
+## ![2025](assets/year-2025.svg)
 
 <a id="benchmarks-2025"></a>
 
-### Benchmarks
+### <img src="assets/benchmarks.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;Benchmarks
 
 <a id="benchmarks-2025-application"></a>
 
-#### Rule Application & Composition
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 Benchmarks" src="assets/benchmarks-2025-en.svg" height="22"></a>`01` &nbsp;Rule Application & Composition
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -352,7 +371,7 @@
 
 <a id="benchmarks-2025-proof"></a>
 
-#### Deduction & Proofs
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 Benchmarks" src="assets/benchmarks-2025-en.svg" height="22"></a>`02` &nbsp;Deduction & Proofs
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -364,7 +383,7 @@
 
 <a id="benchmarks-2025-revision"></a>
 
-#### Exceptions & Rule Updates
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 Benchmarks" src="assets/benchmarks-2025-en.svg" height="22"></a>`03` &nbsp;Exceptions & Rule Updates
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -376,7 +395,7 @@
 
 <a id="benchmarks-2025-policy"></a>
 
-#### Agents & Policy Compliance
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 Benchmarks" src="assets/benchmarks-2025-en.svg" height="22"></a>`04` &nbsp;Agents & Policy Compliance
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -385,7 +404,7 @@
 
 <a id="benchmarks-2025-law"></a>
 
-#### Law & Regulation
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 Benchmarks" src="assets/benchmarks-2025-en.svg" height="22"></a>`05` &nbsp;Law & Regulation
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -396,7 +415,7 @@
 
 <a id="benchmarks-2025-clinical"></a>
 
-#### Clinical Guidelines
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 Benchmarks" src="assets/benchmarks-2025-en.svg" height="22"></a>`06` &nbsp;Clinical Guidelines
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -404,7 +423,7 @@
 
 <a id="benchmarks-2025-domain"></a>
 
-#### Business Rules & Technical Standards
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 Benchmarks" src="assets/benchmarks-2025-en.svg" height="22"></a>`07` &nbsp;Business Rules & Technical Standards
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -415,7 +434,7 @@
 <a id="induction-benchmarks-2025"></a>
 <a id="benchmarks-2025-induction"></a>
 
-#### Rule Induction from Data
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 Benchmarks" src="assets/benchmarks-2025-en.svg" height="22"></a>`08` &nbsp;Rule Induction from Data
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -424,19 +443,21 @@
 
 <a id="benchmarks-2025-interactive"></a>
 
-#### Interactive Rule Discovery
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 Benchmarks" src="assets/benchmarks-2025-en.svg" height="22"></a>`09` &nbsp;Interactive Rule Discovery
 
 | Paper | Venue | Code |
 | --- | --- | --- |
 | [IDEA: Enhancing the Rule Learning Ability of Large Language Model Agent through Induction, Deduction, and Abduction](https://arxiv.org/abs/2408.10455) | [ACL Findings](https://aclanthology.org/2025.findings-acl.698/) | [GitHub](https://github.com/KaiyuHe998/RULEARN_IDEA) |
 
+[↑ Back to index](#index)
+
 <a id="methods-2025"></a>
 
-### Methods
+### <img src="assets/methods.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;Methods
 
 <a id="methods-2025-application"></a>
 
-#### Rule Application & Composition
+#### <a href="#methods-2025"><img align="right" alt="2025 Methods" src="assets/methods-2025-en.svg" height="22"></a>`01` &nbsp;Rule Application & Composition
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -448,7 +469,7 @@
 
 <a id="methods-2025-proof"></a>
 
-#### Deduction & Proofs
+#### <a href="#methods-2025"><img align="right" alt="2025 Methods" src="assets/methods-2025-en.svg" height="22"></a>`02` &nbsp;Deduction & Proofs
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -462,7 +483,7 @@
 
 <a id="methods-2025-revision"></a>
 
-#### Exceptions & Rule Updates
+#### <a href="#methods-2025"><img align="right" alt="2025 Methods" src="assets/methods-2025-en.svg" height="22"></a>`03` &nbsp;Exceptions & Rule Updates
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -472,7 +493,7 @@
 
 <a id="methods-2025-policy"></a>
 
-#### Agents & Policy Compliance
+#### <a href="#methods-2025"><img align="right" alt="2025 Methods" src="assets/methods-2025-en.svg" height="22"></a>`04` &nbsp;Agents & Policy Compliance
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -483,7 +504,7 @@
 
 <a id="methods-2025-law"></a>
 
-#### Law & Regulation
+#### <a href="#methods-2025"><img align="right" alt="2025 Methods" src="assets/methods-2025-en.svg" height="22"></a>`05` &nbsp;Law & Regulation
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -497,7 +518,7 @@
 
 <a id="methods-2025-clinical"></a>
 
-#### Clinical Guidelines
+#### <a href="#methods-2025"><img align="right" alt="2025 Methods" src="assets/methods-2025-en.svg" height="22"></a>`06` &nbsp;Clinical Guidelines
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -505,7 +526,7 @@
 
 <a id="methods-2025-domain"></a>
 
-#### Business Rules & Technical Standards
+#### <a href="#methods-2025"><img align="right" alt="2025 Methods" src="assets/methods-2025-en.svg" height="22"></a>`07` &nbsp;Business Rules & Technical Standards
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -517,7 +538,7 @@
 <a id="induction-methods-2025"></a>
 <a id="methods-2025-induction"></a>
 
-#### Rule Induction from Data
+#### <a href="#methods-2025"><img align="right" alt="2025 Methods" src="assets/methods-2025-en.svg" height="22"></a>`08` &nbsp;Rule Induction from Data
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -533,7 +554,7 @@
 
 <a id="methods-2025-interactive"></a>
 
-#### Interactive Rule Discovery
+#### <a href="#methods-2025"><img align="right" alt="2025 Methods" src="assets/methods-2025-en.svg" height="22"></a>`09` &nbsp;Interactive Rule Discovery
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -541,15 +562,19 @@
 | [WALL-E: World Alignment by Rule Learning Improves World Model-based LLM Agents](https://arxiv.org/abs/2410.07484) | [NeurIPS](https://papers.nips.cc/paper_files/paper/2025/hash/5e772a13ccba5255331240dcd99aa38b-Abstract-Conference.html) | [GitHub](https://github.com/elated-sawyer/WALL-E) |
 | [IDEA: Enhancing the Rule Learning Ability of Large Language Model Agent through Induction, Deduction, and Abduction](https://arxiv.org/abs/2408.10455) | [ACL Findings](https://aclanthology.org/2025.findings-acl.698/) | [GitHub](https://github.com/KaiyuHe998/RULEARN_IDEA) |
 
-## 2024
+[↑ Back to index](#index)
+
+<a id="2024"></a>
+
+## ![2024](assets/year-2024.svg)
 
 <a id="benchmarks-2024"></a>
 
-### Benchmarks
+### <img src="assets/benchmarks.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;Benchmarks
 
 <a id="benchmarks-2024-application"></a>
 
-#### Rule Application & Composition
+#### <a href="#benchmarks-2024"><img align="right" alt="2024 Benchmarks" src="assets/benchmarks-2024-en.svg" height="22"></a>`01` &nbsp;Rule Application & Composition
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -557,7 +582,7 @@
 
 <a id="benchmarks-2024-proof"></a>
 
-#### Deduction & Proofs
+#### <a href="#benchmarks-2024"><img align="right" alt="2024 Benchmarks" src="assets/benchmarks-2024-en.svg" height="22"></a>`02` &nbsp;Deduction & Proofs
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -567,7 +592,7 @@
 
 <a id="benchmarks-2024-revision"></a>
 
-#### Exceptions & Rule Updates
+#### <a href="#benchmarks-2024"><img align="right" alt="2024 Benchmarks" src="assets/benchmarks-2024-en.svg" height="22"></a>`03` &nbsp;Exceptions & Rule Updates
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -575,7 +600,7 @@
 
 <a id="benchmarks-2024-law"></a>
 
-#### Law & Regulation
+#### <a href="#benchmarks-2024"><img align="right" alt="2024 Benchmarks" src="assets/benchmarks-2024-en.svg" height="22"></a>`05` &nbsp;Law & Regulation
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -584,19 +609,21 @@
 <a id="induction-benchmarks-2024"></a>
 <a id="benchmarks-2024-interactive"></a>
 
-#### Interactive Rule Discovery
+#### <a href="#benchmarks-2024"><img align="right" alt="2024 Benchmarks" src="assets/benchmarks-2024-en.svg" height="22"></a>`09` &nbsp;Interactive Rule Discovery
 
 | Paper | Venue | Code |
 | --- | --- | --- |
 | [Mars: Situated Inductive Reasoning in an Open-World Environment](https://arxiv.org/abs/2410.08126) | [NeurIPS](https://proceedings.neurips.cc/paper_files/paper/2024/hash/1fb6d0b52f5e41b11392841a66dbfe7d-Abstract.html) | [GitHub](https://github.com/XiaojuanTang/Mars) |
 
+[↑ Back to index](#index)
+
 <a id="methods-2024"></a>
 
-### Methods
+### <img src="assets/methods.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;Methods
 
 <a id="methods-2024-application"></a>
 
-#### Rule Application & Composition
+#### <a href="#methods-2024"><img align="right" alt="2024 Methods" src="assets/methods-2024-en.svg" height="22"></a>`01` &nbsp;Rule Application & Composition
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -605,7 +632,7 @@
 
 <a id="methods-2024-proof"></a>
 
-#### Deduction & Proofs
+#### <a href="#methods-2024"><img align="right" alt="2024 Methods" src="assets/methods-2024-en.svg" height="22"></a>`02` &nbsp;Deduction & Proofs
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -617,7 +644,7 @@
 
 <a id="methods-2024-law"></a>
 
-#### Law & Regulation
+#### <a href="#methods-2024"><img align="right" alt="2024 Methods" src="assets/methods-2024-en.svg" height="22"></a>`05` &nbsp;Law & Regulation
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -626,7 +653,7 @@
 <a id="induction-methods-2024"></a>
 <a id="methods-2024-induction"></a>
 
-#### Rule Induction from Data
+#### <a href="#methods-2024"><img align="right" alt="2024 Methods" src="assets/methods-2024-en.svg" height="22"></a>`08` &nbsp;Rule Induction from Data
 
 | Paper | Venue | Code |
 | --- | --- | --- |
@@ -634,8 +661,10 @@
 
 <a id="methods-2024-interactive"></a>
 
-#### Interactive Rule Discovery
+#### <a href="#methods-2024"><img align="right" alt="2024 Methods" src="assets/methods-2024-en.svg" height="22"></a>`09` &nbsp;Interactive Rule Discovery
 
 | Paper | Venue | Code |
 | --- | --- | --- |
 | [Mars: Situated Inductive Reasoning in an Open-World Environment](https://arxiv.org/abs/2410.08126) | [NeurIPS](https://proceedings.neurips.cc/paper_files/paper/2024/hash/1fb6d0b52f5e41b11392841a66dbfe7d-Abstract.html) | [GitHub](https://github.com/XiaojuanTang/Mars) |
+
+[↑ Back to index](#index)

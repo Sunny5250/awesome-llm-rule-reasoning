@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="76" viewBox="0 0 880 76">
+  <rect width="880" height="76" rx="8" fill="#12273e"/>
+  <text x="24" y="55" font-family="Arial, sans-serif" font-weight="700" font-size="48" fill="white">2024</text>
+  <g stroke-width="2" fill="none">
+    <path stroke="#395673" d="M165 38H880M646 14H880M646 62H880"/>
+    <path stroke="#47cdbd" d="M446 38H552L576 14H724L748 38H790"/>
+    <path stroke="#a19cff" d="M552 38H624L648 62H766L790 38H880"/>
+  </g>
+  <g fill="#12273e" stroke-width="3">
+    <g stroke="#47cdbd"><circle cx="446" cy="38" r="5"/><circle cx="588" cy="14" r="5"/><circle cx="709" cy="14" r="5"/></g>
+    <g stroke="#a19cff"><circle cx="664" cy="62" r="5"/><circle cx="748" cy="62" r="5"/><circle cx="824" cy="38" r="5"/></g>
+    <g stroke="white"><circle cx="552" cy="38" r="5"/><circle cx="790" cy="38" r="5"/></g>
+  </g>
+</svg>

@@ -1,30 +1,43 @@
 # Awesome LLM Rule Reasoning [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
+<a id="index"></a>
+
 [English](README.md) · **简体中文** · [中文导读](docs/all.md)
+
+**[2026](#2026)**　[基准](#benchmarks-2026)　·　[方法](#methods-2026)<br>
+**[2025](#2025)**　[基准](#benchmarks-2025)　·　[方法](#methods-2025)<br>
+**[2024](#2024)**　[基准](#benchmarks-2024)　·　[方法](#methods-2024)
+
+<details>
+<summary><strong>按研究方向浏览</strong></summary>
 
 | 研究方向 | 基准 | 方法 |
 | --- | --- | --- |
-| 规则应用与组合 | [2026](#benchmarks-2026-application) · [2025](#benchmarks-2025-application) · [2024](#benchmarks-2024-application) | [2026](#methods-2026-application) · [2025](#methods-2025-application) · [2024](#methods-2024-application) |
-| 逻辑演绎与证明 | [2026](#benchmarks-2026-proof) · [2025](#benchmarks-2025-proof) · [2024](#benchmarks-2024-proof) | [2026](#methods-2026-proof) · [2025](#methods-2025-proof) · [2024](#methods-2024-proof) |
-| 例外与规则更新 | [2026](#benchmarks-2026-revision) · [2025](#benchmarks-2025-revision) · [2024](#benchmarks-2024-revision) | [2026](#methods-2026-revision) · [2025](#methods-2025-revision) |
-| 智能体与政策合规 | [2026](#benchmarks-2026-policy) · [2025](#benchmarks-2025-policy) | [2026](#methods-2026-policy) · [2025](#methods-2025-policy) |
-| 法律与监管 | [2026](#benchmarks-2026-law) · [2025](#benchmarks-2025-law) · [2024](#benchmarks-2024-law) | [2026](#methods-2026-law) · [2025](#methods-2025-law) · [2024](#methods-2024-law) |
-| 临床指南与资格判断 | [2026](#benchmarks-2026-clinical) · [2025](#benchmarks-2025-clinical) | [2026](#methods-2026-clinical) · [2025](#methods-2025-clinical) |
-| 业务规则与技术标准 | [2026](#benchmarks-2026-domain) · [2025](#benchmarks-2025-domain) | [2026](#methods-2026-domain) · [2025](#methods-2025-domain) |
-| 从数据归纳规则 | [2026](#benchmarks-2026-induction) · [2025](#benchmarks-2025-induction) | [2026](#methods-2026-induction) · [2025](#methods-2025-induction) · [2024](#methods-2024-induction) |
-| 交互式规则发现 | [2026](#benchmarks-2026-interactive) · [2025](#benchmarks-2025-interactive) · [2024](#benchmarks-2024-interactive) | [2026](#methods-2026-interactive) · [2025](#methods-2025-interactive) · [2024](#methods-2024-interactive) |
+| `01` 规则应用与组合 | [2026](#benchmarks-2026-application) · [2025](#benchmarks-2025-application) · [2024](#benchmarks-2024-application) | [2026](#methods-2026-application) · [2025](#methods-2025-application) · [2024](#methods-2024-application) |
+| `02` 逻辑演绎与证明 | [2026](#benchmarks-2026-proof) · [2025](#benchmarks-2025-proof) · [2024](#benchmarks-2024-proof) | [2026](#methods-2026-proof) · [2025](#methods-2025-proof) · [2024](#methods-2024-proof) |
+| `03` 例外与规则更新 | [2026](#benchmarks-2026-revision) · [2025](#benchmarks-2025-revision) · [2024](#benchmarks-2024-revision) | [2026](#methods-2026-revision) · [2025](#methods-2025-revision) |
+| `04` 智能体与政策合规 | [2026](#benchmarks-2026-policy) · [2025](#benchmarks-2025-policy) | [2026](#methods-2026-policy) · [2025](#methods-2025-policy) |
+| `05` 法律与监管 | [2026](#benchmarks-2026-law) · [2025](#benchmarks-2025-law) · [2024](#benchmarks-2024-law) | [2026](#methods-2026-law) · [2025](#methods-2025-law) · [2024](#methods-2024-law) |
+| `06` 临床指南与资格判断 | [2026](#benchmarks-2026-clinical) · [2025](#benchmarks-2025-clinical) | [2026](#methods-2026-clinical) · [2025](#methods-2025-clinical) |
+| `07` 业务规则与技术标准 | [2026](#benchmarks-2026-domain) · [2025](#benchmarks-2025-domain) | [2026](#methods-2026-domain) · [2025](#methods-2025-domain) |
+| `08` 从数据归纳规则 | [2026](#benchmarks-2026-induction) · [2025](#benchmarks-2025-induction) | [2026](#methods-2026-induction) · [2025](#methods-2025-induction) · [2024](#methods-2024-induction) |
+| `09` 交互式规则发现 | [2026](#benchmarks-2026-interactive) · [2025](#benchmarks-2025-interactive) · [2024](#benchmarks-2024-interactive) | [2026](#methods-2026-interactive) · [2025](#methods-2025-interactive) · [2024](#methods-2024-interactive) |
 
-## 2026
+</details>
+
+<a id="2026"></a>
+
+## ![2026](assets/year-2026.svg)
 
 <a id="benchmarks-2026"></a>
 
-### 基准
+### <img src="assets/benchmarks.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;基准
 
 <a id="benchmarks-2026-application"></a>
 
-#### 规则应用与组合
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 基准" src="assets/benchmarks-2026-zh.svg" height="22"></a>`01` &nbsp;规则应用与组合
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [CausalNarrative: Benchmarking Counterfactual Reasoning in Large Language Models with Corresponding Rules and Narratives](https://arxiv.org/abs/2612.07472) | arXiv | — |
 | [AuDiR: Diagnosing Audio Reasoning with Rule and Percept Interventions](https://arxiv.org/abs/2611.12478) | arXiv | — |
@@ -39,9 +52,9 @@
 
 <a id="benchmarks-2026-proof"></a>
 
-#### 逻辑演绎与证明
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 基准" src="assets/benchmarks-2026-zh.svg" height="22"></a>`02` &nbsp;逻辑演绎与证明
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data](https://arxiv.org/abs/2611.33303) | arXiv | — |
 | [Probing for Long-Horizon Deductive Reasoning Capabilities in Language Models with Prolog](https://arxiv.org/abs/2610.11592) | [EMNLP Findings](https://aclanthology.org/2026.findings-emnlp.1888/) | [GitHub](https://github.com/halnegheimish/ProloNg) |
@@ -56,9 +69,9 @@
 
 <a id="benchmarks-2026-revision"></a>
 
-#### 例外与规则更新
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 基准" src="assets/benchmarks-2026-zh.svg" height="22"></a>`03` &nbsp;例外与规则更新
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [RULE-EDIT: Benchmarking Rule-Level Knowledge Editing in Large Language Models](https://aclanthology.org/2026.findings-emnlp.1924/) | EMNLP Findings | — |
 | [ArgGYM: A Procedural, Engine-Verified Benchmark for Structured Defeasible Reasoning](https://arxiv.org/abs/2609.38409) | arXiv | [GitHub](https://github.com/ieddeveci/ArgGYM) |
@@ -72,9 +85,9 @@
 
 <a id="benchmarks-2026-policy"></a>
 
-#### 智能体与政策合规
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 基准" src="assets/benchmarks-2026-zh.svg" height="22"></a>`04` &nbsp;智能体与政策合规
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Deogen: Automatic Benchmark Generation for Reasoning over Policies](https://arxiv.org/abs/2610.38687) | arXiv | — |
 | [R2A-Sales: A Policy-Atom-Matched Benchmark for Rule-to-Action Gaps in Goal-Directed Sales Agents](https://arxiv.org/abs/2610.34185) | arXiv | [GitHub](https://github.com/qinyh10300/R2A-Sales-Benchmark) |
@@ -90,9 +103,9 @@
 
 <a id="benchmarks-2026-law"></a>
 
-#### 法律与监管
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 基准" src="assets/benchmarks-2026-zh.svg" height="22"></a>`05` &nbsp;法律与监管
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [CRRBench: Benchmarking LLMs on Rule-Conditioned Contract Risk Review](https://arxiv.org/abs/2612.38322) | arXiv | [GitHub](https://github.com/TimeOverflow/CRRBench) |
 | [Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers](https://arxiv.org/abs/2612.38286) | arXiv | — |
@@ -109,9 +122,9 @@
 
 <a id="benchmarks-2026-clinical"></a>
 
-#### 临床指南与资格判断
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 基准" src="assets/benchmarks-2026-zh.svg" height="22"></a>`06` &nbsp;临床指南与资格判断
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Benchmarking Clinical Decision Pathway Adherence in Large Language Models](https://arxiv.org/abs/2608.26592) | arXiv | — |
 | [Can I Take Another Dose? DoseBench: Evaluating LLM Decision-Making in OTC Dosing QA](https://arxiv.org/abs/2606.04262) | arXiv | [GitHub](https://github.com/yibo-hu-lab/DoseBench) |
@@ -119,9 +132,9 @@
 
 <a id="benchmarks-2026-domain"></a>
 
-#### 业务规则与技术标准
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 基准" src="assets/benchmarks-2026-zh.svg" height="22"></a>`07` &nbsp;业务规则与技术标准
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [InsClaimBench: Benchmarking Insurance Claim Adjudication Across the Decision Chain](https://arxiv.org/abs/2610.09671) | arXiv | — |
 | [Selective Compliance in Financial Rule Reasoning: A Solver-Verified Chinese Benchmark and Empirical Analysis](https://aclanthology.org/2026.finnlp-1.44/) | FinNLP | — |
@@ -135,9 +148,9 @@
 <a id="induction-benchmarks-2026"></a>
 <a id="benchmarks-2026-induction"></a>
 
-#### 从数据归纳规则
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 基准" src="assets/benchmarks-2026-zh.svg" height="22"></a>`08` &nbsp;从数据归纳规则
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Multimodal In-Context Learning with Explicit Rule Induction](https://arxiv.org/abs/2610.41754) | arXiv | — |
 | [RuleForge: Inferring and Instantiating Latent Visual Rules as Executable Programs](https://arxiv.org/abs/2610.38737) | arXiv | — |
@@ -147,9 +160,9 @@
 
 <a id="benchmarks-2026-interactive"></a>
 
-#### 交互式规则发现
+#### <a href="#benchmarks-2026"><img align="right" alt="2026 基准" src="assets/benchmarks-2026-zh.svg" height="22"></a>`09` &nbsp;交互式规则发现
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [AdaExploreBench: Benchmarking LLM Agents for Proactive Exploration and Test-time Adaptation in Evolving Environments](https://arxiv.org/abs/2610.25950) | arXiv | — |
 | [Witness: Discovery, Deciphering, and Epiphany in Interactive Puzzle Environments](https://arxiv.org/abs/2609.32208) | arXiv | [GitHub](https://github.com/fleet-ai/witnessbench) |
@@ -158,15 +171,17 @@
 | [HERO'S JOURNEY: Testing Complex Rule Induction with Text Games](https://arxiv.org/abs/2606.02556) | arXiv | [GitHub](https://github.com/asherz720/HerosJourney) |
 | [Failing to Falsify: Evaluating and Mitigating Confirmation Bias in Language Models](https://arxiv.org/abs/2604.02485) | [NeurIPS](https://neurips.cc/virtual/2026/poster/152161) | [GitHub](https://github.com/ayushjhaveri/llm-confirmation-bias) |
 
+[↑ 返回目录](#index)
+
 <a id="methods-2026"></a>
 
-### 方法
+### <img src="assets/methods.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;方法
 
 <a id="methods-2026-application"></a>
 
-#### 规则应用与组合
+#### <a href="#methods-2026"><img align="right" alt="2026 方法" src="assets/methods-2026-zh.svg" height="22"></a>`01` &nbsp;规则应用与组合
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [WitnessPlay: Autonomous Counterfactual Discovery Outperforms Frontier Judges in Reasoning RLVR](https://arxiv.org/abs/2612.32032) | arXiv | — |
 | [Aligning Judge Models to Be Logically Consistent Multi-Rule Interpreters](https://arxiv.org/abs/2611.29975) | arXiv | [GitHub](https://github.com/princeton-polaris-lab/inconsistent-judges) |
@@ -181,9 +196,9 @@
 
 <a id="methods-2026-proof"></a>
 
-#### 逻辑演绎与证明
+#### <a href="#methods-2026"><img align="right" alt="2026 方法" src="assets/methods-2026-zh.svg" height="22"></a>`02` &nbsp;逻辑演绎与证明
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data](https://arxiv.org/abs/2611.33303) | arXiv | — |
 | [Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models](https://arxiv.org/abs/2612.04365) | arXiv | [GitHub](https://github.com/Thiggel/Spinning-Straw-into-Gold) |
@@ -205,9 +220,9 @@
 
 <a id="methods-2026-revision"></a>
 
-#### 例外与规则更新
+#### <a href="#methods-2026"><img align="right" alt="2026 方法" src="assets/methods-2026-zh.svg" height="22"></a>`03` &nbsp;例外与规则更新
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](https://arxiv.org/abs/2612.38409) | arXiv | [GitHub](https://github.com/dududuck00/agent-memory-boundaries) |
 | [Can a Cacheable Decision Model Follow Rules?](https://arxiv.org/abs/2609.37832) | arXiv | [GitHub](https://github.com/AltSlate-Labs/certo-rules-or-reuse) |
@@ -218,9 +233,9 @@
 
 <a id="methods-2026-policy"></a>
 
-#### 智能体与政策合规
+#### <a href="#methods-2026"><img align="right" alt="2026 方法" src="assets/methods-2026-zh.svg" height="22"></a>`04` &nbsp;智能体与政策合规
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Which Rules Govern Which Actions: Specification Modeling of Agent Skills](https://arxiv.org/abs/2612.14628) | arXiv | — |
 | [Don't prompt, graph it: Reliable SOP compliance via workflow graphs](https://www.amazon.science/publications/dont-prompt-graph-it-reliable-sop-compliance-via-workflow-graphs) | NeurIPS AABA4ET Workshop | — |
@@ -241,9 +256,9 @@
 
 <a id="methods-2026-law"></a>
 
-#### 法律与监管
+#### <a href="#methods-2026"><img align="right" alt="2026 方法" src="assets/methods-2026-zh.svg" height="22"></a>`05` &nbsp;法律与监管
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers](https://arxiv.org/abs/2612.38286) | arXiv | — |
 | [ARCCS: An Automated Regulatory Compliance Checking System](https://arxiv.org/abs/2610.01345) | [EMNLP Demos](https://aclanthology.org/2026.emnlp-demos.10/) | [GitHub](https://github.com/geofila/ARCCS) |
@@ -259,9 +274,9 @@
 
 <a id="methods-2026-clinical"></a>
 
-#### 临床指南与资格判断
+#### <a href="#methods-2026"><img align="right" alt="2026 方法" src="assets/methods-2026-zh.svg" height="22"></a>`06` &nbsp;临床指南与资格判断
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Refining and Aligning Clinical Reasoning with Health Guidelines via Formal Constraints](https://arxiv.org/abs/2611.32247) | arXiv | — |
 | [Latent Decision Flow Rewards for Clinical Guideline Reasoning](https://arxiv.org/abs/2610.38709) | arXiv | [GitHub](https://github.com/mims-harvard/GUIDER) |
@@ -274,9 +289,9 @@
 
 <a id="methods-2026-domain"></a>
 
-#### 业务规则与技术标准
+#### <a href="#methods-2026"><img align="right" alt="2026 方法" src="assets/methods-2026-zh.svg" height="22"></a>`07` &nbsp;业务规则与技术标准
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Reconstructing Corporate Climate Disclosure Scores from Public Rules and Coarse Labels](https://arxiv.org/abs/2612.22546) | arXiv | — |
 | [ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification](https://arxiv.org/abs/2612.15625) | arXiv | — |
@@ -295,9 +310,9 @@
 <a id="induction-methods-2026"></a>
 <a id="methods-2026-induction"></a>
 
-#### 从数据归纳规则
+#### <a href="#methods-2026"><img align="right" alt="2026 方法" src="assets/methods-2026-zh.svg" height="22"></a>`08` &nbsp;从数据归纳规则
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Why Policy Prompts Are Not Enough: Learning Decision Playbooks for Fair and Auditable LLM Governance](https://arxiv.org/abs/2611.36355) | arXiv | — |
 | [ALBI: LLM-Guided Inductive Logic Programming via Iterative Generate-Test-Constrain Refinement](https://arxiv.org/abs/2611.05039) | arXiv | [GitHub](https://github.com/seddiqbenterki/albi) |
@@ -323,25 +338,29 @@
 
 <a id="methods-2026-interactive"></a>
 
-#### 交互式规则发现
+#### <a href="#methods-2026"><img align="right" alt="2026 方法" src="assets/methods-2026-zh.svg" height="22"></a>`09` &nbsp;交互式规则发现
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Joint Learning of Experiential Rules and Policies for Large Language Model Agents](https://arxiv.org/abs/2606.27136) | arXiv | — |
 | [Failing to Falsify: Evaluating and Mitigating Confirmation Bias in Language Models](https://arxiv.org/abs/2604.02485) | [NeurIPS](https://neurips.cc/virtual/2026/poster/152161) | [GitHub](https://github.com/ayushjhaveri/llm-confirmation-bias) |
 | [RIMRULE: Improving Tool-Using Language Agents via MDL-Guided Rule Learning](https://arxiv.org/abs/2601.00086) | [ACL](https://aclanthology.org/2026.acl-long.1599/) | — |
 
-## 2025
+[↑ 返回目录](#index)
+
+<a id="2025"></a>
+
+## ![2025](assets/year-2025.svg)
 
 <a id="benchmarks-2025"></a>
 
-### 基准
+### <img src="assets/benchmarks.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;基准
 
 <a id="benchmarks-2025-application"></a>
 
-#### 规则应用与组合
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 基准" src="assets/benchmarks-2025-zh.svg" height="22"></a>`01` &nbsp;规则应用与组合
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [LogiNumSynth: Synthesizing Joint Logical-Numerical Reasoning Problems for Language Models](https://arxiv.org/abs/2510.11031) | arXiv | [GitHub](https://github.com/nju-websoft/LogiNumSynth) |
 | [Evaluating Generalization Capability of Language Models across Abductive, Deductive and Inductive Logical Reasoning](https://aclanthology.org/2025.coling-main.330/) | COLING | [GitHub](https://github.com/YuSheng-00/UniADILR) |
@@ -352,9 +371,9 @@
 
 <a id="benchmarks-2025-proof"></a>
 
-#### 逻辑演绎与证明
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 基准" src="assets/benchmarks-2025-zh.svg" height="22"></a>`02` &nbsp;逻辑演绎与证明
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Normative Reasoning in Large Language Models: A Comparative Benchmark from Logical and Modal Perspectives](https://arxiv.org/abs/2510.26606) | [BlackboxNLP](https://aclanthology.org/2025.blackboxnlp-1.17/) | [GitHub](https://github.com/kmineshima/NeuBAROCO) |
 | [MuSLR: Multimodal Symbolic Logical Reasoning](https://arxiv.org/abs/2509.25851) | [NeurIPS](https://papers.neurips.cc/paper_files/paper/2025/hash/4a69d58b1a64fd931ef72cd93b71dcbe-Abstract-Conference.html) | [GitHub](https://github.com/Aiden0526/MuSLR) |
@@ -364,9 +383,9 @@
 
 <a id="benchmarks-2025-revision"></a>
 
-#### 例外与规则更新
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 基准" src="assets/benchmarks-2025-zh.svg" height="22"></a>`03` &nbsp;例外与规则更新
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [MultiLogicNMR(er): A Benchmark and Neural-Symbolic Framework for Non-monotonic Reasoning with Multiple Extensions](https://aclanthology.org/2025.emnlp-main.927/) | EMNLP | [GitHub](https://github.com/sysulic/MultiLogicNMRer) |
 | [Generics and Default Reasoning in Large Language Models](https://arxiv.org/abs/2508.13718) | arXiv | — |
@@ -376,18 +395,18 @@
 
 <a id="benchmarks-2025-policy"></a>
 
-#### 智能体与政策合规
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 基准" src="assets/benchmarks-2025-zh.svg" height="22"></a>`04` &nbsp;智能体与政策合规
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Bridging LLMs and Symbolic Reasoning in Educational QA Systems: Insights from the XAI Challenge at IJCNN 2025](https://arxiv.org/abs/2508.01263) | [ITADATA](https://ceur-ws.org/Vol-4152/paper98.pdf) | — |
 | [ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning](https://arxiv.org/abs/2503.22738) | [ICML](https://proceedings.mlr.press/v267/chen25ae.html) | — |
 
 <a id="benchmarks-2025-law"></a>
 
-#### 法律与监管
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 基准" src="assets/benchmarks-2025-zh.svg" height="22"></a>`05` &nbsp;法律与监管
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Benchmarking Multi-Step Legal Reasoning and Analyzing Chain-of-Thought Effects in Large Language Models](https://arxiv.org/abs/2511.07979) | arXiv | [GitHub](https://github.com/yuwenhan07/MSLR-Bench) |
 | [CLEAR: A Framework Enabling Large Language Models to Discern Confusing Legal Paragraphs](https://aclanthology.org/2025.findings-emnlp.475/) | EMNLP Findings | — |
@@ -396,17 +415,17 @@
 
 <a id="benchmarks-2025-clinical"></a>
 
-#### 临床指南与资格判断
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 基准" src="assets/benchmarks-2025-zh.svg" height="22"></a>`06` &nbsp;临床指南与资格判断
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [MedGUIDE: Benchmarking Clinical Decision-Making in Large Language Models](https://arxiv.org/abs/2505.11613) | arXiv | — |
 
 <a id="benchmarks-2025-domain"></a>
 
-#### 业务规则与技术标准
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 基准" src="assets/benchmarks-2025-zh.svg" height="22"></a>`07` &nbsp;业务规则与技术标准
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Do Large Language Models Understand Data Visualization Rules?](https://arxiv.org/abs/2602.20137) | [NeurIPS LXAI Workshop](https://www.latinxinai.org/neurips-2025) | — |
 | [PricingLogic: Evaluating LLMs Reasoning on Complex Tourism Pricing Tasks](https://arxiv.org/abs/2510.12409) | [EMNLP](https://aclanthology.org/2025.emnlp-main.393/) | [GitHub](https://github.com/EIT-NLP/PricingLogic) |
@@ -415,30 +434,32 @@
 <a id="induction-benchmarks-2025"></a>
 <a id="benchmarks-2025-induction"></a>
 
-#### 从数据归纳规则
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 基准" src="assets/benchmarks-2025-zh.svg" height="22"></a>`08` &nbsp;从数据归纳规则
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Reasoning Can Hurt the Inductive Abilities of Large Language Models](https://arxiv.org/abs/2505.24225) | [NeurIPS](https://proceedings.neurips.cc/paper_files/paper/2025/hash/94f087ae1cc87511d7b098359fc4eaae-Abstract-Conference.html) | — |
 | [InductionBench: LLMs Fail in the Simplest Complexity Class](https://arxiv.org/abs/2502.15823) | [ACL](https://aclanthology.org/2025.acl-long.1287/) | [GitHub](https://github.com/Wenyueh/inductive_reasoning_benchmark) |
 
 <a id="benchmarks-2025-interactive"></a>
 
-#### 交互式规则发现
+#### <a href="#benchmarks-2025"><img align="right" alt="2025 基准" src="assets/benchmarks-2025-zh.svg" height="22"></a>`09` &nbsp;交互式规则发现
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [IDEA: Enhancing the Rule Learning Ability of Large Language Model Agent through Induction, Deduction, and Abduction](https://arxiv.org/abs/2408.10455) | [ACL Findings](https://aclanthology.org/2025.findings-acl.698/) | [GitHub](https://github.com/KaiyuHe998/RULEARN_IDEA) |
 
+[↑ 返回目录](#index)
+
 <a id="methods-2025"></a>
 
-### 方法
+### <img src="assets/methods.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;方法
 
 <a id="methods-2025-application"></a>
 
-#### 规则应用与组合
+#### <a href="#methods-2025"><img align="right" alt="2025 方法" src="assets/methods-2025-zh.svg" height="22"></a>`01` &nbsp;规则应用与组合
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Aligning Large Language Models with Procedural Rules: An Autoregressive State-Tracking Prompting for In-Game Trading](https://arxiv.org/abs/2510.25014) | arXiv | — |
 | [LogiNumSynth: Synthesizing Joint Logical-Numerical Reasoning Problems for Language Models](https://arxiv.org/abs/2510.11031) | arXiv | [GitHub](https://github.com/nju-websoft/LogiNumSynth) |
@@ -448,9 +469,9 @@
 
 <a id="methods-2025-proof"></a>
 
-#### 逻辑演绎与证明
+#### <a href="#methods-2025"><img align="right" alt="2025 方法" src="assets/methods-2025-zh.svg" height="22"></a>`02` &nbsp;逻辑演绎与证明
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [MuSLR: Multimodal Symbolic Logical Reasoning](https://arxiv.org/abs/2509.25851) | [NeurIPS](https://papers.neurips.cc/paper_files/paper/2025/hash/4a69d58b1a64fd931ef72cd93b71dcbe-Abstract-Conference.html) | [GitHub](https://github.com/Aiden0526/MuSLR) |
 | [Non-Interactive Symbolic-Aided Chain-of-Thought for Logical Reasoning](https://arxiv.org/abs/2508.12425) | [PACLIC](https://aclanthology.org/2025.paclic-1.29/) | — |
@@ -462,9 +483,9 @@
 
 <a id="methods-2025-revision"></a>
 
-#### 例外与规则更新
+#### <a href="#methods-2025"><img align="right" alt="2025 方法" src="assets/methods-2025-zh.svg" height="22"></a>`03` &nbsp;例外与规则更新
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Conflict-Aware Fusion: Mitigating Logic Inertia in Large Language Models via Structured Cognitive Priors](https://arxiv.org/abs/2512.06393) | arXiv | [GitHub](https://github.com/14H034160212/lemo) |
 | [MultiLogicNMR(er): A Benchmark and Neural-Symbolic Framework for Non-monotonic Reasoning with Multiple Extensions](https://aclanthology.org/2025.emnlp-main.927/) | EMNLP | [GitHub](https://github.com/sysulic/MultiLogicNMRer) |
@@ -472,9 +493,9 @@
 
 <a id="methods-2025-policy"></a>
 
-#### 智能体与政策合规
+#### <a href="#methods-2025"><img align="right" alt="2025 方法" src="assets/methods-2025-zh.svg" height="22"></a>`04` &nbsp;智能体与政策合规
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Policy-Aware Generative AI for Safe, Auditable Data Access Governance](https://arxiv.org/abs/2510.23474) | [KSE](https://doi.org/10.1109/KSE68178.2025.11309632) | — |
 | [Towards Enforcing Company Policy Adherence in Agentic Workflows](https://arxiv.org/abs/2507.16459) | [EMNLP Industry](https://aclanthology.org/2025.emnlp-industry.41/) | [GitHub](https://github.com/IBM-Labs/tool_guard) |
@@ -483,9 +504,9 @@
 
 <a id="methods-2025-law"></a>
 
-#### 法律与监管
+#### <a href="#methods-2025"><img align="right" alt="2025 方法" src="assets/methods-2025-zh.svg" height="22"></a>`05` &nbsp;法律与监管
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [LLM-Assisted Formalization Enables Deterministic Detection of Statutory Inconsistency in the Internal Revenue Code](https://arxiv.org/abs/2511.11954) | arXiv | [GitHub](https://github.com/borchuluun/section121-inconsistency-detection) |
 | [CLEAR: A Framework Enabling Large Language Models to Discern Confusing Legal Paragraphs](https://aclanthology.org/2025.findings-emnlp.475/) | EMNLP Findings | — |
@@ -497,17 +518,17 @@
 
 <a id="methods-2025-clinical"></a>
 
-#### 临床指南与资格判断
+#### <a href="#methods-2025"><img align="right" alt="2025 方法" src="assets/methods-2025-zh.svg" height="22"></a>`06` &nbsp;临床指南与资格判断
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Logic Sketch Prompting (LSP): A Deterministic and Interpretable Prompting Method](https://arxiv.org/abs/2512.22258) | arXiv | — |
 
 <a id="methods-2025-domain"></a>
 
-#### 业务规则与技术标准
+#### <a href="#methods-2025"><img align="right" alt="2025 方法" src="assets/methods-2025-zh.svg" height="22"></a>`07` &nbsp;业务规则与技术标准
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [A Rule-Aware Prompt Framework for Structured Numeric Reasoning in Cyber-Physical Systems](https://arxiv.org/abs/2512.12794) | arXiv | — |
 | [PricingLogic: Evaluating LLMs Reasoning on Complex Tourism Pricing Tasks](https://arxiv.org/abs/2510.12409) | [EMNLP](https://aclanthology.org/2025.emnlp-main.393/) | [GitHub](https://github.com/EIT-NLP/PricingLogic) |
@@ -517,9 +538,9 @@
 <a id="induction-methods-2025"></a>
 <a id="methods-2025-induction"></a>
 
-#### 从数据归纳规则
+#### <a href="#methods-2025"><img align="right" alt="2025 方法" src="assets/methods-2025-zh.svg" height="22"></a>`08` &nbsp;从数据归纳规则
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Learned-Rule-Augmented Large Language Model Evaluators](https://arxiv.org/abs/2512.01958) | arXiv | — |
 | [SVBRD-LLM: Self-Verifying Behavioral Rule Discovery for Autonomous Vehicle Identification](https://arxiv.org/abs/2511.14977) | arXiv | — |
@@ -533,33 +554,37 @@
 
 <a id="methods-2025-interactive"></a>
 
-#### 交互式规则发现
+#### <a href="#methods-2025"><img align="right" alt="2025 方法" src="assets/methods-2025-zh.svg" height="22"></a>`09` &nbsp;交互式规则发现
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Cogito, Ergo Ludo: An Agent that Learns to Play by Reasoning and Planning](https://arxiv.org/abs/2509.25052) | arXiv | — |
 | [WALL-E: World Alignment by Rule Learning Improves World Model-based LLM Agents](https://arxiv.org/abs/2410.07484) | [NeurIPS](https://papers.nips.cc/paper_files/paper/2025/hash/5e772a13ccba5255331240dcd99aa38b-Abstract-Conference.html) | [GitHub](https://github.com/elated-sawyer/WALL-E) |
 | [IDEA: Enhancing the Rule Learning Ability of Large Language Model Agent through Induction, Deduction, and Abduction](https://arxiv.org/abs/2408.10455) | [ACL Findings](https://aclanthology.org/2025.findings-acl.698/) | [GitHub](https://github.com/KaiyuHe998/RULEARN_IDEA) |
 
-## 2024
+[↑ 返回目录](#index)
+
+<a id="2024"></a>
+
+## ![2024](assets/year-2024.svg)
 
 <a id="benchmarks-2024"></a>
 
-### 基准
+### <img src="assets/benchmarks.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;基准
 
 <a id="benchmarks-2024-application"></a>
 
-#### 规则应用与组合
+#### <a href="#benchmarks-2024"><img align="right" alt="2024 基准" src="assets/benchmarks-2024-zh.svg" height="22"></a>`01` &nbsp;规则应用与组合
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [RuleRAG: Rule-Guided Retrieval-Augmented Generation with Language Models for Question Answering](https://arxiv.org/abs/2410.22353) | arXiv | [GitHub](https://github.com/chenzhongwu20/RuleRAG_ICL_FT) |
 
 <a id="benchmarks-2024-proof"></a>
 
-#### 逻辑演绎与证明
+#### <a href="#benchmarks-2024"><img align="right" alt="2024 基准" src="assets/benchmarks-2024-zh.svg" height="22"></a>`02` &nbsp;逻辑演绎与证明
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Boosting Deductive Reasoning with Step Signals In RLHF](https://arxiv.org/abs/2410.09528) | arXiv | [GitHub](https://github.com/zhangyipin/mused) |
 | [P-FOLIO: Evaluating and Improving Logical Reasoning with Abundant Human-Written Reasoning Chains](https://arxiv.org/abs/2410.09207) | [EMNLP Findings](https://aclanthology.org/2024.findings-emnlp.966/) | — |
@@ -567,47 +592,49 @@
 
 <a id="benchmarks-2024-revision"></a>
 
-#### 例外与规则更新
+#### <a href="#benchmarks-2024"><img align="right" alt="2024 基准" src="assets/benchmarks-2024-zh.svg" height="22"></a>`03` &nbsp;例外与规则更新
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Benchmarking Defeasible Reasoning with Large Language Models -- Initial Experiments and Future Directions](https://arxiv.org/abs/2410.12509) | [NeLaMKRR Workshop](https://jurisinformaticscenter.github.io/NeLaMKRR2024/) | — |
 
 <a id="benchmarks-2024-law"></a>
 
-#### 法律与监管
+#### <a href="#benchmarks-2024"><img align="right" alt="2024 基准" src="assets/benchmarks-2024-zh.svg" height="22"></a>`05` &nbsp;法律与监管
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Can Large Language Models Grasp Legal Theories? Enhance Legal Reasoning with Insights from Multi-Agent Collaboration](https://arxiv.org/abs/2410.02507) | [EMNLP Findings](https://aclanthology.org/2024.findings-emnlp.445/) | [GitHub](https://github.com/yuanwk99/MALR) |
 
 <a id="induction-benchmarks-2024"></a>
 <a id="benchmarks-2024-interactive"></a>
 
-#### 交互式规则发现
+#### <a href="#benchmarks-2024"><img align="right" alt="2024 基准" src="assets/benchmarks-2024-zh.svg" height="22"></a>`09` &nbsp;交互式规则发现
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Mars: Situated Inductive Reasoning in an Open-World Environment](https://arxiv.org/abs/2410.08126) | [NeurIPS](https://proceedings.neurips.cc/paper_files/paper/2024/hash/1fb6d0b52f5e41b11392841a66dbfe7d-Abstract.html) | [GitHub](https://github.com/XiaojuanTang/Mars) |
 
+[↑ 返回目录](#index)
+
 <a id="methods-2024"></a>
 
-### 方法
+### <img src="assets/methods.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;方法
 
 <a id="methods-2024-application"></a>
 
-#### 规则应用与组合
+#### <a href="#methods-2024"><img align="right" alt="2024 方法" src="assets/methods-2024-zh.svg" height="22"></a>`01` &nbsp;规则应用与组合
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [RuleRAG: Rule-Guided Retrieval-Augmented Generation with Language Models for Question Answering](https://arxiv.org/abs/2410.22353) | arXiv | [GitHub](https://github.com/chenzhongwu20/RuleRAG_ICL_FT) |
 | [Chain of Condition: Construct, Verify and Solve Conditions for Conditional Question Answering](https://arxiv.org/abs/2408.05442) | [EMNLP Findings](https://aclanthology.org/2024.findings-emnlp.968/) | [GitHub](https://github.com/Infinite-set/Chain-of-Condition) |
 
 <a id="methods-2024-proof"></a>
 
-#### 逻辑演绎与证明
+#### <a href="#methods-2024"><img align="right" alt="2024 方法" src="assets/methods-2024-zh.svg" height="22"></a>`02` &nbsp;逻辑演绎与证明
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Verifiable, Debuggable, and Repairable Commonsense Logical Reasoning via LLM-based Theory Resolution](https://aclanthology.org/2024.emnlp-main.379/) | EMNLP | — |
 | [Boosting Deductive Reasoning with Step Signals In RLHF](https://arxiv.org/abs/2410.09528) | arXiv | [GitHub](https://github.com/zhangyipin/mused) |
@@ -617,25 +644,27 @@
 
 <a id="methods-2024-law"></a>
 
-#### 法律与监管
+#### <a href="#methods-2024"><img align="right" alt="2024 方法" src="assets/methods-2024-zh.svg" height="22"></a>`05` &nbsp;法律与监管
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Can Large Language Models Grasp Legal Theories? Enhance Legal Reasoning with Insights from Multi-Agent Collaboration](https://arxiv.org/abs/2410.02507) | [EMNLP Findings](https://aclanthology.org/2024.findings-emnlp.445/) | [GitHub](https://github.com/yuanwk99/MALR) |
 
 <a id="induction-methods-2024"></a>
 <a id="methods-2024-induction"></a>
 
-#### 从数据归纳规则
+#### <a href="#methods-2024"><img align="right" alt="2024 方法" src="assets/methods-2024-zh.svg" height="22"></a>`08` &nbsp;从数据归纳规则
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Follow the Rules: Reasoning for Video Anomaly Detection with Large Language Models](https://arxiv.org/abs/2407.10299) | [ECCV](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/10568.pdf) | [GitHub](https://github.com/Yuchen413/AnomalyRuler) |
 
 <a id="methods-2024-interactive"></a>
 
-#### 交互式规则发现
+#### <a href="#methods-2024"><img align="right" alt="2024 方法" src="assets/methods-2024-zh.svg" height="22"></a>`09` &nbsp;交互式规则发现
 
-| 论文 | 发表会议或期刊 | 代码 |
+| 论文 | 会议/期刊 | 代码 |
 | --- | --- | --- |
 | [Mars: Situated Inductive Reasoning in an Open-World Environment](https://arxiv.org/abs/2410.08126) | [NeurIPS](https://proceedings.neurips.cc/paper_files/paper/2024/hash/1fb6d0b52f5e41b11392841a66dbfe7d-Abstract.html) | [GitHub](https://github.com/XiaojuanTang/Mars) |
+
+[↑ 返回目录](#index)

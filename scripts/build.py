@@ -154,10 +154,58 @@ def paper_row(p):
     return f"| {title} | {venue} | {' · '.join(code) or '—'} |"
 
 
+def section_art(rows):
+    """Render the year dividers and visual keys shared by both languages."""
+    colors = {'benchmarks': '#087b72', 'methods': '#5a49b5'}
+    icons = {
+        'benchmarks': 'M5 18V13 M12 18V5 M19 18V9',
+        'methods': 'M2 8 12 3 22 8 12 13Z M2 13 12 18 22 13 M2 18 12 23 22 18',
+    }
+    for slug, color in colors.items():
+        yield f'assets/{slug}.svg', f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="{color}"/>
+  <path transform="translate(4 4)" d="{icons[slug]}" fill="none" stroke="white"
+        stroke-width="{3.5 if slug == 'benchmarks' else 1.8}" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
+"""
+    for year in sorted({venue_year(p)[1] for p in rows if set('BM') & set(p['roles'])}):
+        yield f'assets/year-{year}.svg', f"""<svg xmlns="http://www.w3.org/2000/svg" width="880" height="76" viewBox="0 0 880 76">
+  <rect width="880" height="76" rx="8" fill="#12273e"/>
+  <text x="24" y="55" font-family="Arial, sans-serif" font-weight="700" font-size="48" fill="white">{year}</text>
+  <g stroke-width="2" fill="none">
+    <path stroke="#395673" d="M165 38H880M646 14H880M646 62H880"/>
+    <path stroke="#47cdbd" d="M446 38H552L576 14H724L748 38H790"/>
+    <path stroke="#a19cff" d="M552 38H624L648 62H766L790 38H880"/>
+  </g>
+  <g fill="#12273e" stroke-width="3">
+    <g stroke="#47cdbd"><circle cx="446" cy="38" r="5"/><circle cx="588" cy="14" r="5"/><circle cx="709" cy="14" r="5"/></g>
+    <g stroke="#a19cff"><circle cx="664" cy="62" r="5"/><circle cx="748" cy="62" r="5"/><circle cx="824" cy="38" r="5"/></g>
+    <g stroke="white"><circle cx="552" cy="38" r="5"/><circle cx="790" cy="38" r="5"/></g>
+  </g>
+</svg>
+"""
+        for slug, color in colors.items():
+            for lang in ('en', 'zh'):
+                title = slug.title() if lang == 'en' else ('基准' if slug == 'benchmarks' else '方法')
+                w = 92 if lang == 'zh' else (142 if slug == 'benchmarks' else 118)
+                yield f'assets/{slug}-{year}-{lang}.svg', f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="22" viewBox="0 0 {w} 22">
+  <rect width="{w}" height="22" rx="5" fill="{color}"/>
+  <path d="M41 5v12" stroke="white" stroke-opacity=".45"/>
+  <g font-family="Arial,'Noto Sans CJK SC',sans-serif" font-weight="600" font-size="12" fill="white">
+    <text x="7" y="15">{year}</text>
+    <text x="48" y="15">{title}</text>
+  </g>
+  <path transform="translate({w-11} 11)" stroke="white" stroke-width="1.5" stroke-linecap="round" fill="none" d="M0 4V-4 M-3 -1L0 -4 3 -1"/>
+</svg>
+"""
+
+
 def readme_fields(rows, chinese=False):
+    lang = 'zh' if chinese else 'en'
+    numbers = {area: f'{i:02}' for i, area in enumerate(AREAS, 1)}
     language = ('[English](README.md) · **简体中文** · [中文导读](docs/all.md)'
                 if chinese else '**English** · [简体中文](README.zh-CN.md)')
-    columns = '| 论文 | 发表会议或期刊 | 代码 |' if chinese else '| Paper | Venue | Code |'
+    columns = '| 论文 | 会议/期刊 | 代码 |' if chinese else '| Paper | Venue | Code |'
     roles = {'B': 'benchmarks', 'M': 'methods'}
     groups = {}
     for p in rows:
@@ -172,25 +220,35 @@ def readme_fields(rows, chinese=False):
     nav = ['| 研究方向 | 基准 | 方法 |' if chinese else '| Research Area | Benchmarks | Methods |',
            '| --- | --- | --- |']
     body = []
+    shortcuts = []
     anchors = {}
+    top = '返回目录' if chinese else 'Back to index'
     for year in years:
-        body.append(f'## {year}')
+        body.append(f'<a id="{year}"></a>\n\n## ![{year}](assets/year-{year}.svg)')
+        links = []
         for role, slug in roles.items():
             selected = [area for area in AREAS if (year, role, area) in groups]
             if not selected:
                 continue
             heading = ROLES[role] if chinese else slug.title()
-            body.append(f'<a id="{slug}-{year}"></a>\n\n### {heading}')
+            links.append(f'[{heading}](#{slug}-{year})')
+            icon = f'<img src="assets/{slug}.svg" width="26" height="26" align="absmiddle" alt="">'
+            body.append(f'<a id="{slug}-{year}"></a>\n\n### {icon} &nbsp;{heading}')
             first_induction = next((a for a in selected if a in ('induction', 'interactive')), None)
             for area in selected:
                 anchor = f'{slug}-{year}-{area}'
                 anchors[year, role, area] = anchor
                 # Keep the original links to the rule induction sections working.
                 legacy = f'<a id="induction-{slug}-{year}"></a>\n' if area == first_induction else ''
-                body.append(f'{legacy}<a id="{anchor}"></a>\n\n#### {headings[area]}')
+                marker = (f'<a href="#{slug}-{year}"><img align="right" alt="{year} {heading}" '
+                          f'src="assets/{slug}-{year}-{lang}.svg" height="22"></a>')
+                body.append(f'{legacy}<a id="{anchor}"></a>\n\n#### {marker}`{numbers[area]}` &nbsp;{headings[area]}')
                 table = [columns, '| --- | --- | --- |']
                 table.extend(paper_row(p) for p in groups[year, role, area])
                 body.append('\n'.join(table))
+
+            body.append(f'[↑ {top}](#index)')
+        shortcuts.append(f'**[{year}](#{year})**　' + '　·　'.join(links))
 
     for area, heading in headings.items():
         cells = []
@@ -199,8 +257,10 @@ def readme_fields(rows, chinese=False):
                      for y in years if (y, role, area) in anchors]
             cells.append(' · '.join(links) or '—')
         if any(cell != '—' for cell in cells):
-            nav.append(f"| {heading} | {' | '.join(cells)} |")
-    return {'LANGUAGE': language, 'CONTENTS': '\n'.join(nav), 'PAPERS': '\n\n'.join(body)}
+            nav.append(f"| `{numbers[area]}` {heading} | {' | '.join(cells)} |")
+    return {'LANGUAGE': language, 'YEARS': '<br>\n'.join(shortcuts),
+            'BROWSE': '按研究方向浏览' if chinese else 'Browse by research area',
+            'CONTENTS': '\n'.join(nav), 'PAPERS': '\n\n'.join(body)}
 
 
 def views(rows):
@@ -235,6 +295,7 @@ def views(rows):
             src = src.replace('@@' + key + '@@', str(val))
         return src.rstrip() + '\n'
 
+    yield from section_art(rows)
     for page_name, chinese in [('README.md', False), ('README.zh-CN.md', True)]:
         yield page_name, template('readme.md.in', readme_fields(rows, chinese))
     fields = dict(START=START[:7].replace('-', '.'), END=END[:7].replace('-', '.'))
