@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 761" width="1180" height="761" role="img">
+<title>A timeline of research questions</title><desc>Selected work, newest first. Dates refer to the papers in this collection.</desc>
+<style>text{font-family:Arial,"Liberation Sans",sans-serif;fill:#173444}.h{font-size:31px;font-weight:700}.s{font-size:19px;fill:#48626c}.g{font-size:22px;font-weight:700}.k{font-size:20px;font-weight:600}.n{font-size:19px;fill:#425a69}</style>
+<rect width="100%" height="100%" rx="16" fill="#f6f9fa"/>
+<text x="36" y="49" class="h" text-anchor="start">A timeline of research questions</text>
+<text x="36" y="82" class="s" text-anchor="start">Selected work, newest first. Dates refer to the papers in this collection.</text>
+<path d="M234 143 V683" fill="none" stroke="#9cb5b8" stroke-width="2"/>
+<text x="36" y="150" class="k" text-anchor="start" style="fill:#07695e">Dec 2026</text>
+<circle cx="234" cy="143" r="9" fill="#07695e"/>
+<circle cx="234" cy="143" r="3" fill="#fff"/>
+<text x="270" y="150" class="g" text-anchor="start">What should change after a rule update?</text>
+<text x="270" y="180" class="n" text-anchor="start">Local policy drift   /   CRRBench   /   WitnessPlay</text>
+<path d="M270 203 H1138" fill="none" stroke="#e2eaec" stroke-width="2"/>
+<text x="36" y="240" class="k" text-anchor="start" style="fill:#07695e">Sep–Nov 2026</text>
+<circle cx="234" cy="233" r="9" fill="#07695e"/>
+<circle cx="234" cy="233" r="3" fill="#fff"/>
+<text x="270" y="240" class="g" text-anchor="start">Can the stated grounds justify a correct answer?</text>
+<text x="270" y="270" class="n" text-anchor="start">BAR   /   RuleTrek   /   RGDT-Bench</text>
+<path d="M270 293 H1138" fill="none" stroke="#e2eaec" stroke-width="2"/>
+<text x="36" y="330" class="k" text-anchor="start" style="fill:#07695e">May–Aug 2026</text>
+<circle cx="234" cy="323" r="9" fill="#07695e"/>
+<circle cx="234" cy="323" r="3" fill="#fff"/>
+<text x="270" y="330" class="g" text-anchor="start">Which rule applies at each step, and which exception wins?</text>
+<text x="270" y="360" class="n" text-anchor="start">DeReLab   /   RuleWorld and DynaRule   /   NormBench</text>
+<path d="M270 383 H1138" fill="none" stroke="#e2eaec" stroke-width="2"/>
+<text x="36" y="420" class="k" text-anchor="start" style="fill:#07695e">Jan–Apr 2026</text>
+<circle cx="234" cy="413" r="9" fill="#07695e"/>
+<circle cx="234" cy="413" r="3" fill="#fff"/>
+<text x="270" y="420" class="g" text-anchor="start">Can an external solver execute the right interpretation?</text>
+<text x="270" y="450" class="n" text-anchor="start">LLM+ASP   /   DeonticBench   /   FinRule-Bench</text>
+<path d="M270 473 H1138" fill="none" stroke="#e2eaec" stroke-width="2"/>
+<text x="36" y="510" class="k" text-anchor="start" style="fill:#225795">Jul–Dec 2025</text>
+<circle cx="234" cy="503" r="9" fill="#225795"/>
+<circle cx="234" cy="503" r="3" fill="#fff"/>
+<text x="270" y="510" class="g" text-anchor="start">How do we separate policy translation from execution?</text>
+<text x="270" y="540" class="n" text-anchor="start">PricingLogic and CaR   /   LogiNumSynth   /   LogicIF</text>
+<path d="M270 563 H1138" fill="none" stroke="#e2eaec" stroke-width="2"/>
+<text x="36" y="600" class="k" text-anchor="start" style="fill:#225795">Jan–Jun 2025</text>
+<circle cx="234" cy="593" r="9" fill="#225795"/>
+<circle cx="234" cy="593" r="3" fill="#fff"/>
+<text x="270" y="600" class="g" text-anchor="start">Can models transfer rules across tasks and workflows?</text>
+<text x="270" y="630" class="n" text-anchor="start">RuleReasoner   /   GuideBench   /   SOPBench</text>
+<path d="M270 653 H1138" fill="none" stroke="#e2eaec" stroke-width="2"/>
+<text x="36" y="690" class="k" text-anchor="start" style="fill:#774482">Jun–Dec 2024</text>
+<circle cx="234" cy="683" r="9" fill="#774482"/>
+<circle cx="234" cy="683" r="3" fill="#fff"/>
+<text x="270" y="690" class="g" text-anchor="start">Can a model infer or apply an unfamiliar rule?</text>
+<text x="270" y="720" class="n" text-anchor="start">RuleArena   /   MIRAGE   /   RuleBench and IRFT</text>
+</svg>

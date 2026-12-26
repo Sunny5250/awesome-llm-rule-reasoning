@@ -1,0 +1,87 @@
+# Awesome LLM Rule Reasoning [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
+
+A collection of **benchmarks, datasets, methods and studies** on how large language models apply, discover, verify and revise rules.
+
+**大语言模型规则推理** · @@N@@ 篇论文 · @@START@@ 至 @@END@@ · 最新命中 @@LATEST@@ · @@RES@@ 篇附作者资源
+
+[**All papers ↓**](docs/all.md) · [**Benchmarks (@@B@@)**](docs/benchmarks.md) · [**Methods (@@M@@)**](docs/methods.md) · [Diagnostics (@@D@@)](docs/diagnostics.md) · [Surveys (@@S@@)](docs/surveys.md)
+
+[中文选题导读](GUIDE.md) · [离线检索 / Offline search](index.html) · [BibTeX](data/papers.bib) · [CSV](data/papers.csv) · [JSON](data/papers.json) · [Contribute](CONTRIBUTING.md)
+
+**Start here** · [Rule learning survey](https://doi.org/10.3724/2096-7004.di.2025.0161) · [Logical reasoning survey](https://arxiv.org/abs/2502.09100) · [Hypothesis discovery survey](https://arxiv.org/abs/2505.21935) · [Earlier foundations](FOUNDATIONS.md)
+
+Each paper appears once in the [full list](#paper-list-by-topic). The role tags can overlap. Dates use early public records, usually the arXiv v1 submission date. Venue years may differ. See [coverage and caveats](METHODOLOGY.md).
+
+## Table of Contents
+
+- [Featured Methods with Code](#featured-methods-with-code)
+- [Recommended Benchmarks](#recommended-benchmarks)
+- [Recent Research by Venue](#recent-research-by-venue)
+- [Paper Tree](#paper-tree) · [Timeline](#timeline)
+- [Dataset Comparison](#dataset-comparison)
+- [Paper List by Topic](#paper-list-by-topic)
+- [Contributing and Citation](#contributing-and-citation)
+
+## Featured Methods with Code
+
+Representative implementations across retrieval, formalization, symbolic execution, verification, induction and training. The papers use different test sets and budgets. Star badges show how many GitHub users starred each repository.
+
+@@METHODS@@
+
+[All @@M@@ method papers with Chinese notes →](docs/methods.md) · [↑ Contents](#table-of-contents)
+
+## Recommended Benchmarks
+
+Use the tables to choose a task by the kind of rule the model has to handle. A dash means no verified project link was available in this snapshot.
+
+@@BENCHMARKS@@
+
+[All @@B@@ benchmark and dataset papers →](docs/benchmarks.md) · [Compare dataset sizes](#dataset-comparison) · [↑ Contents](#table-of-contents)
+
+## Recent Research by Venue
+
+**@@PUBLISHED@@ papers with a publication or conference record.** Venues with at least five entries are shown here. [Browse all venues and workshops →](docs/venues.md) Main tracks, Findings, workshops and shared tasks have separate labels. Other papers are included in the [reverse chronological list](docs/all.md) and [topic index](#paper-list-by-topic). An arXiv label means we have yet to verify a separate publication record.
+
+@@VENUES@@
+
+## Paper Tree
+
+[![Four branches of LLM rule reasoning with 13 primary topics and paper counts](assets/paper-tree.svg)](assets/paper-tree.svg)
+
+Each paper has one primary topic. The examples illustrate the research question in each branch.
+
+## Timeline
+
+[![Research questions from rule updates in December 2026 back to unfamiliar rule application in 2024](assets/timeline.svg)](assets/timeline.svg)
+
+[2026](docs/all.md#2026) · [2025](docs/all.md#2025) · [2024](docs/all.md#2024) · [↑ Contents](#table-of-contents)
+
+## Dataset Comparison
+
+The units matter. A condition-level annotation, a test problem and a contract paired with one rule count different things. Follow the dataset name to the paper for split definitions and version details.
+
+@@DATASETS@@
+
+## Paper List by Topic
+
+**B** benchmark or dataset · **M** method · **D** diagnostic study · **S** survey. Within each topic, papers run newest to oldest. Month-only dates come after day-level entries for that month.
+
+@@LINKS@@
+
+| 主题与中文简介 | 论文 | B | M | D | S |
+| --- | ---: | ---: | ---: | ---: | ---: |
+@@TOPICS@@
+
+[SemEval 2026 Task 11](docs/shared-task.md) includes @@SHARED@@ papers on a shared evaluation. Counts refer to papers, so a benchmark used by multiple teams does not imply multiple independent datasets.
+
+@@LISTS@@
+
+## Contributing and Citation
+
+Corrections and missing papers are welcome. Please include the primary source and any author-maintained code or data. See [contribution instructions](CONTRIBUTING.md) and [selection criteria](METHODOLOGY.md).
+
+To cite an individual study, import the [BibTeX file](data/papers.bib) and check the final publication record. The bibliography includes preprints.
+
+The structure draws on [M-3LAB’s Awesome Industrial Anomaly Detection](https://github.com/M-3LAB/awesome-industrial-anomaly-detection), [Awesome LLM Reasoning](https://github.com/atfortes/awesome-llm-reasoning) and [Awesome LLM Reasoning with NeSy](https://github.com/NJUAgent/Awesome-LLM-Reasoning-with-NeSy). The diagrams and Chinese notes were created for this collection.
+
+[↑ Contents](#table-of-contents)
