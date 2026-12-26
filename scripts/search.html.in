@@ -10,11 +10,9 @@
 *{box-sizing:border-box}body{margin:0;background:var(--white);color:var(--navy);font:16px/1.6 system-ui,"PingFang SC","Microsoft Yahei",sans-serif}
 a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
 main,header>div{width:min(1000px,92%);margin:auto}
-header{background:var(--navy);color:white}header>div{padding:24px 0}
-.kicker,.date,footer{font:13px/1.6 ui-monospace,monospace;letter-spacing:.035em}
-.kicker{color:#9edfd3;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-h1{font-size:clamp(26px,4vw,34px);margin:15px 0 8px;letter-spacing:-.035em;line-height:1.3}
-header p{color:#c4dbdd;margin:0;font-size:15px}
+header>div{padding:24px 0 18px;border-bottom:2px solid var(--navy);display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}.period{font-size:14px;color:var(--muted)}
+.date,footer{font:13px/1.6 ui-monospace,monospace;letter-spacing:.035em}
+h1{font-size:clamp(26px,4vw,34px);margin:0;letter-spacing:-.035em;line-height:1.3}
 .filters{padding:25px 0 17px;border-bottom:1px solid var(--stroke)}
 .inputs{display:grid;grid-template-columns:minmax(220px,1fr) auto auto;gap:12px}
 input,select,button{font:inherit;color:inherit;border:1px solid var(--stroke);border-radius:7px;background:white;padding:11px 13px;min-width:0}
@@ -30,7 +28,7 @@ input[type=checkbox]{width:16px;height:16px;accent-color:var(--teal)}
 .controls{margin:14px 0;justify-content:space-between}
 .controls button{border:0;padding:4px 0 4px 15px;color:var(--teal);background:none;font-size:14px}
 #counter{font-size:15px;font-weight:600}
-article{display:grid;grid-template-columns:136px minmax(0,1fr);gap:13px;background:var(--white);padding:19px 0;border-bottom:1px solid #dce5e0}
+article{display:grid;grid-template-columns:90px minmax(0,1fr);gap:13px;background:var(--white);padding:19px 0;border-bottom:1px solid #dce5e0}
 .date{font-size:14px;font-weight:650}.source{font-size:12px;color:var(--muted);margin-top:2px}
 h2{font-size:19px;line-height:1.4;margin:0 0 5px;letter-spacing:-.012em}h2 a{color:var(--navy)}
 p{margin:7px 0 10px}article p{font-size:15px;line-height:1.65}
@@ -47,13 +45,12 @@ label{margin-left:0}.inputs select{font-size:14px;padding:9px}.filters{padding:1
 </head>
 <body>
 <header><div>
-<div class="kicker"><span>AWESOME LLM RULE REASONING</span><span>@@START@@ — @@END@@</span></div>
-<h1>LLM 规则推理论文</h1>
+<h1>LLM 规则推理</h1><span class="period">@@START@@ — @@END@@</span>
 </div></header>
 <main>
 <section class="filters" aria-label="筛选条件">
 <div class="inputs">
-<input id="query" type="search" placeholder="搜题名、作者、会议或论文编号" aria-label="搜索" autocomplete="off">
+<input id="query" type="search" placeholder="搜索论文、作者、会议或编号" aria-label="搜索" autocomplete="off">
 <select id="topic" aria-label="主题"><option value="main">规则推理</option><option value="induced">规则归纳</option><option value="">所有论文</option></select>
 <select id="year" aria-label="年份"><option value="">所有年份</option></select></div>
 <div class="tabs" id="tabs"><label><input type="checkbox" id="resources">有配套资源</label></div>
@@ -69,27 +66,28 @@ label{margin-left:0}.inputs select{font-size:14px;padding:9px}.filters{padding:1
 const $=id=>document.getElementById(id);
 const {topics,papers,learning}=JSON.parse($('dataset').textContent);
 const roles={B:'基准',M:'方法',D:'分析',S:'综述'};
-const clean=s=>s.normalize('NFKC').toLowerCase();
+const clean=s=>s.normalize('NFKC').toLowerCase().replace(/[-–—_.]/g,'');
 const corpus=papers.map(p=>clean([p.date,p.title,p.venue,...p.authors,p.name,topics[p.topic],p.summary,p.paper,p.other_version,...p.resources].join(' ')));
 let role='',page=0;
 const size=24;
 const create=(tag,t,c)=>{const e=document.createElement(tag);if(t)e.textContent=t;if(c)e.className=c;return e};
 function anchor(url,t){const a=create('a',t);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
-function card(p){
+function card(p,i,visible){
  const article=create('article'),left=create('div'),body=create('div');
- left.append(create('div',p.date,'date'));
+ if(!i||p.date.slice(0,7)!==visible[i-1].date.slice(0,7))left.append(create('div',p.date.slice(0,7),'date'));
  const title=create('h2');title.append(anchor(p.paper,p.title));
  body.append(title,create('p',p.summary));
- if(p.venue)left.append(create('div',p.venue,'source'));
+
  const row=create('div',null,'rowInfo');
  for(const url of p.resources){
   let name=new URL(url).hostname.replace(/^www\./,'');
   if(name==='github.com')name='GitHub';
+  if(name==='gitee.com')name='Gitee';
   if(name==='huggingface.co')name=url.includes('/datasets/')?'数据集':'模型';
   row.append(anchor(url,name))
  }
  const details=create('details');details.append(create('summary','作者与出处'),create('div',p.authors.join(', ')));
- details.append(anchor(p.paper,p.date_source));
+ details.append(p.date+' · ',anchor(p.paper,p.venue&&!p.other_version?p.venue:p.date_source));
  if(p.other_version)details.append(' · ',anchor(p.other_version,p.venue&&p.paper.includes('arxiv.org')?p.venue:'其他版本'));
  row.append(details);body.append(row);article.append(left,body);return article
 }
@@ -112,7 +110,7 @@ function render(){
  const pages=Math.ceil(out.length/size);
  const from=page*size,to=Math.min(from+size,out.length);
  $('results').replaceChildren(...out.slice(from,to).map(card));
- $('counter').textContent=out.length?('第 '+(from+1)+'–'+to+' 篇，共 '+out.length+' 篇'):'没有匹配的论文';
+ $('counter').textContent=out.length?(from+1)+'–'+to+' / '+out.length:'没有匹配的论文';
  $('page').textContent=(pages?page+1:0)+' / '+pages;
  $('prev').disabled=page===0;$('next').disabled=page+1>=pages
 }
@@ -121,7 +119,7 @@ const subtopics=create('optgroup');subtopics.label='细分主题';
 for(const [id,title] of Object.entries(topics))subtopics.append(new Option(title,id));
 $('topic').add(subtopics);
 $('topic').addEventListener('input',()=>{
- if(role==='S'&&$('topic').value==='main')role=''
+ role=''
 });
 for(const y of new Set(papers.map(p=>p.date.slice(0,4))))$('year').add(new Option(y,y));
 for(const code of ['',...Object.keys(roles).filter(r=>papers.some(p=>p.roles.includes(r)))]){

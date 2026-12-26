@@ -80,8 +80,8 @@ def safe(text):
     return re.sub(r'([\[\]|*])', r'\\\1', text)
 
 
-def resources(p):
-    return ' · '.join(f'[{label(url)}]({url})' for url in p['resources'])
+def resources(p, limit=None):
+    return ' · '.join(f'[{label(url)}]({url})' for url in p['resources'][:limit])
 
 
 def entry(p):
@@ -90,10 +90,11 @@ def entry(p):
     return f"- [{safe(p['title'])}]({p['paper']}){extra}<br>\n  {safe(p['summary'])}"
 
 
-def page(title, papers):
+def page(slug, title, papers):
     years = sorted({p['date'][:4] for p in papers}, reverse=True)
-    links = ['[首页](../README.md)', '[基准](benchmarks.md)', '[方法](methods.md)', '[分析](analysis.md)',
+    links = ['[首页](../README.md)', '[推理](reasoning.md)', '[基准](benchmarks.md)', '[方法](methods.md)', '[分析](analysis.md)',
              '[归纳](induction.md)', '[全部](all.md)']
+    links = [x for x in links if not x.endswith('(' + slug + '.md)')]
     lines = ['# ' + title, ' · '.join(links), ' · '.join(f'[{y}](#{y})' for y in years)]
     for y in years:
         lines.append('## ' + y)
@@ -138,7 +139,7 @@ def views(rows):
         'all': ('全部论文', rows),
     }
     for slug, (title, group) in pages.items():
-        yield 'docs/' + slug + '.md', page(title, group)
+        yield 'docs/' + slug + '.md', page(slug, title, group)
 
     csv_out = io.StringIO()
     writer = csv.DictWriter(csv_out, fieldnames=FIELDS, lineterminator='\n')
@@ -163,14 +164,16 @@ def views(rows):
     def featured(match):
         key, name, note = match.groups()
         p = by_id[key.replace('_', '.')]
-        return f"| [{name}]({p['paper']}) | {note} | {resources(p)} |"
+        links = resources(p, limit=1)
+        link = f" · {links}" if links else ""
+        return f"| [{name}]({p['paper']}){link} | {note} |"
 
     front = template('readme.md.in', dict(CORE=len(applied), INDUCTION=len(induced)))
     front = re.sub(r'^@@P([0-9_]+)@@ (.+?) \| (.+)$', featured, front, flags=re.M)
     if '@@' in front:
         raise ValueError('Unresolved front page template')
     yield 'README.md', front
-    fields = dict(START=START, END=END)
+    fields = dict(START=START[:7].replace('-', '.'), END=END[:7].replace('-', '.'))
     payload = json.dumps(dict(topics=TOPICS, learning=sorted(LEARNING), papers=rows), ensure_ascii=False, separators=(',', ':'))
     yield 'index.html', template('search.html.in', dict(PAYLOAD=payload.replace('<', '\\u003c'), **fields))
 

@@ -1,6 +1,6 @@
 # 规则推理基准
 
-[首页](../README.md) · [基准](benchmarks.md) · [方法](methods.md) · [分析](analysis.md) · [归纳](induction.md) · [全部](all.md)
+[首页](../README.md) · [推理](reasoning.md) · [方法](methods.md) · [分析](analysis.md) · [归纳](induction.md) · [全部](all.md)
 
 [2026](#2026) · [2025](#2025) · [2024](#2024)
 
@@ -29,7 +29,7 @@
   用企业实际披露记录检验模型编写的中小企业认定规则及过渡条款。
 
 - [AuDiR: Diagnosing Audio Reasoning with Rule and Percept Interventions](https://arxiv.org/abs/2611.12478)<br>
-  分别补充音频题所需的规则和听觉线索，区分听错、缺知识和用错规则。
+  分别给出声音线索和判定规则，区分听错、缺少规则和用错规则。
 
 - [Follow the Policy, Fail the Benchmark: Auditing and Revising Policy-Based Decision Benchmarks](https://arxiv.org/abs/2611.07042) · [GitHub](https://github.com/SugarRuy/BAR-Policy-Decision)<br>
   对照政策原文重算九个基准的答案，修正漏掉的条件和计分错误。
@@ -106,7 +106,7 @@
   按桌游规则判断哪些行动需要检定，再改变玩家措辞观察裁判是否改判。
 
 - [Immediate Inference: The Missing Foundation in Large Language Model Logical Reasoning](https://aclanthology.org/2026.acl-long.808/)<br>
-  明示命题换位规则，检验模型能否完成合法变换并拒绝无效变换。
+  给出命题换位规则，检查模型能否区分有效变换和无效变换。
 
 ### 2026-06
 
@@ -115,6 +115,9 @@
 
 - [QMFOL: Benchmarking Large Language Model Reasoning via Quantifiable Monadic First-Order Logic Test Case Generation](https://arxiv.org/abs/2606.20227)<br>
   控制合取前件与析取后件的宽度，测量模型串联多条条件规则的能力。
+
+- [DeFAb: A Dataset for Grounded Scientific Discovery through Defeasible Abduction](https://arxiv.org/abs/2606.18557)<br>
+  让模型为反例补写例外，再检查哪些原有结论仍应成立。
 
 - [From Statute to Control Flow: Span-Grounded Deontic Trees for Defeasible Scope Parsing](https://arxiv.org/abs/2606.08932) · [GitHub](https://github.com/AlexJJJChen/NormBench)<br>
   把中英文法条解析成可追溯到原文的条件树，检查模型遗漏的嵌套例外。
@@ -207,7 +210,7 @@
 ### 2025-10
 
 - [Normative Reasoning in Large Language Models: A Comparative Benchmark from Logical and Modal Perspectives](https://arxiv.org/abs/2510.26606) · [GitHub](https://github.com/kmineshima/NeuBAROCO)<br>
-  从义务规则和个案事实推出结论，比较肯定前件和否定后件等推理形式。
+  比较义务、许可和可能性判断，检查模型能否推出规范允许的结论。
 
 - [HSCodeComp: A Realistic and Expert-level Benchmark for Deep Search Agents in Hierarchical Rule Application](https://arxiv.org/abs/2510.19631) · [数据](https://huggingface.co/datasets/AIDC-AI/HSCodeComp)<br>
   依据分层关税归类规则，从含噪商品描述推定十位商品编码。
@@ -219,7 +222,7 @@
   改写十类游戏的常用规则，测试模型能否适应陌生玩法。
 
 - [PricingLogic: Evaluating LLMs Reasoning on Complex Tourism Pricing Tasks](https://arxiv.org/abs/2510.12409) · [GitHub](https://github.com/EIT-NLP/PricingLogic)<br>
-  从旅游订单提取计价参数，把多项优惠条款编成程序算出最终价格。
+  按旅客资格、票价和优惠叠加条件计算团费。
 
 - [Analyzing and Internalizing Complex Policy Documents for LLM Agents](https://arxiv.org/abs/2510.11588)<br>
   按业务分支条件复杂度生成任务，分离条件条款并定向合成预训练数据。
@@ -242,7 +245,7 @@
   将三十五种原子规则组合成图文推理链，分模块核验跨模态规则应用。
 
 - [Safety Compliance: Rethinking LLM Safety Reasoning through the Lens of Compliance](https://arxiv.org/abs/2509.22250)<br>
-  依据欧盟人工智能法和数据保护条例构造情境，训练模型判断行为合规性。
+  要求模型指出适用的欧盟法规，据此判断行为是否合规。
 
 ### 2025-08
 
@@ -312,7 +315,7 @@
   比较常识和形式规则发生冲突时，模型与人如何使用推理规则。
 
 - [SylloBio-NLI: Evaluating Large Language Models on Biomedical Syllogistic Reasoning](https://arxiv.org/abs/2410.14399) · [GitHub](https://github.com/neuro-symbolic-ai/SylloBio-NLI)<br>
-  用生物医学事实实例化七类推理规则，分别检查结论和引用的前提。
+  用生物医学事实构造三段论，核查模型的结论和所引前提。
 
 - [Benchmarking Defeasible Reasoning with Large Language Models -- Initial Experiments and Future Directions](https://arxiv.org/abs/2410.12509)<br>
   将可撤销规则转写成自然语言，测试例外和冲突如何改变结论。

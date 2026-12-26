@@ -63,7 +63,7 @@
     ],
     "topic": "change",
     "name": "",
-    "summary": "税法或行李条款改动后，怎样只更新受影响的记忆？",
+    "summary": "只改一条税务或行李规定，检查模型能否更新相关记忆并保留其余判断。",
     "resources": [
       "https://github.com/dududuck00/agent-memory-boundaries"
     ],
@@ -85,7 +85,7 @@
     ],
     "topic": "policy",
     "name": "",
-    "summary": "隐去资格判定所需事实，观察用户自称合格是否改变政策建议。",
+    "summary": "资格材料不全时，用户自称符合条件会改变模型的建议吗？",
     "resources": [
       "https://github.com/jenhsia/user-claims-in-llm-advice"
     ],
@@ -405,7 +405,7 @@
     ],
     "topic": "application",
     "name": "AuDiR",
-    "summary": "分别补充音频题所需的规则和听觉线索，区分听错、缺知识和用错规则。",
+    "summary": "分别给出声音线索和判定规则，区分听错、缺少规则和用错规则。",
     "resources": [],
     "venue": ""
   },
@@ -1999,7 +1999,7 @@
     ],
     "topic": "proof",
     "name": "IIBench",
-    "summary": "明示命题换位规则，检验模型能否完成合法变换并拒绝无效变换。",
+    "summary": "给出命题换位规则，检查模型能否区分有效变换和无效变换。",
     "resources": [],
     "venue": "ACL 2026"
   },
@@ -2045,7 +2045,7 @@
     ],
     "topic": "proof",
     "name": "Boethius",
-    "summary": "让模型先选出匹配前提的三段论规则，再代入具体词项推断。",
+    "summary": "先从前提中选出三段论模式，再代入具体词项判断结论。",
     "resources": [],
     "venue": "ACL 2026"
   },
@@ -2202,6 +2202,26 @@
     "topic": "proof",
     "name": "QMFOLBench",
     "summary": "控制合取前件与析取后件的宽度，测量模型串联多条条件规则的能力。",
+    "resources": [],
+    "venue": ""
+  },
+  {
+    "date": "2026-06-17",
+    "date_source": "arXiv",
+    "title": "DeFAb: A Dataset for Grounded Scientific Discovery through Defeasible Abduction",
+    "authors": [
+      "Patrick Cooper",
+      "Avyay Sadhu",
+      "Alvaro Velasquez"
+    ],
+    "paper": "https://arxiv.org/abs/2606.18557",
+    "other_version": "",
+    "roles": [
+      "B"
+    ],
+    "topic": "defeasible",
+    "name": "DeFAb",
+    "summary": "让模型为反例补写例外，再检查哪些原有结论仍应成立。",
     "resources": [],
     "venue": ""
   },
@@ -3587,30 +3607,6 @@
   {
     "date": "2025-10-30",
     "date_source": "arXiv",
-    "title": "GraphCompliance: Structure-Aware Regulatory Compliance through Policy-Context Graph Alignment",
-    "authors": [
-      "Jiseong Chung",
-      "Ronny Ko",
-      "Won-Yong Shin",
-      "Wonchul Yoo",
-      "Tae-Wan Kim"
-    ],
-    "paper": "https://arxiv.org/abs/2510.26309",
-    "other_version": "",
-    "roles": [
-      "M"
-    ],
-    "topic": "policy",
-    "name": "GraphCompliance",
-    "summary": "分别构建政策图和事实图，将条款条件与涉事主体、事件逐一对齐后判断合规性。",
-    "resources": [
-      "https://github.com/CHUNG-JiSeong/GraphCompliance"
-    ],
-    "venue": ""
-  },
-  {
-    "date": "2025-10-30",
-    "date_source": "arXiv",
     "title": "Normative Reasoning in Large Language Models: A Comparative Benchmark from Logical and Modal Perspectives",
     "authors": [
       "Kentaro Ozeki",
@@ -3628,7 +3624,7 @@
     ],
     "topic": "defeasible",
     "name": "",
-    "summary": "从义务规则和个案事实推出结论，比较肯定前件和否定后件等推理形式。",
+    "summary": "比较义务、许可和可能性判断，检查模型能否推出规范允许的结论。",
     "resources": [
       "https://github.com/kmineshima/NeuBAROCO"
     ],
@@ -3827,7 +3823,7 @@
     ],
     "topic": "application",
     "name": "PricingLogic / CaR",
-    "summary": "从旅游订单提取计价参数，把多项优惠条款编成程序算出最终价格。",
+    "summary": "按旅客资格、票价和优惠叠加条件计算团费。",
     "resources": [
       "https://github.com/EIT-NLP/PricingLogic"
     ],
@@ -4107,7 +4103,7 @@
     ],
     "topic": "policy",
     "name": "Safety Compliance",
-    "summary": "依据欧盟人工智能法和数据保护条例构造情境，训练模型判断行为合规性。",
+    "summary": "要求模型指出适用的欧盟法规，据此判断行为是否合规。",
     "resources": [],
     "venue": ""
   },
@@ -5012,7 +5008,7 @@
     ],
     "topic": "proof",
     "name": "SR-FoT",
-    "summary": "让模型提出一般判据，再主动核实个案事实，按判据得出结论。",
+    "summary": "让模型先提出一般规则，再逐项核实个案前提并推出答案。",
     "resources": [
       "https://github.com/RodeWayne/SR-FoT"
     ],
@@ -5253,7 +5249,7 @@
     ],
     "topic": "proof",
     "name": "SylloBio-NLI",
-    "summary": "用生物医学事实实例化七类推理规则，分别检查结论和引用的前提。",
+    "summary": "用生物医学事实构造三段论，核查模型的结论和所引前提。",
     "resources": [
       "https://github.com/neuro-symbolic-ai/SylloBio-NLI"
     ],

@@ -1,36 +1,32 @@
 # Awesome LLM Rule Reasoning [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-[规则推理](docs/reasoning.md)收录 @@CORE@@ 篇关于大模型如何应用和检验规则的论文。[规则归纳](docs/induction.md)另列 @@INDUCTION@@ 篇，关注模型如何从样例中发现规则。
-
-[**推理基准**](docs/benchmarks.md) · [**推理方法**](docs/methods.md) · [实验分析](docs/analysis.md) · [全部论文](docs/all.md)
+**[规则推理 · @@CORE@@ 篇](docs/reasoning.md)**　[评测基准](docs/benchmarks.md) · [推理方法](docs/methods.md) · [实验分析](docs/analysis.md)　｜　[规则归纳 · @@INDUCTION@@ 篇](docs/induction.md)
 
 ## 代表性基准
 
-| 论文 | 任务 | 资源 |
-| --- | --- | --- |
-@@P2612_38322@@ CRRBench | 按审查条款和豁免条件判断合同风险
-@@P2610_19698@@ RuleTrek | 跨文件找齐事实，选出适用条款并完成推断
-@@P2608_30413@@ DeReLab | 新证据出现后，判断哪些结论需要撤回
-@@P2608_26832@@ RuleWeaver | 同时核对答案和用到的规则
-@@P2604_04443@@ DeonticBench | 根据税务、航空、移民和住房规定处理个案
-@@P2510_12409@@ PricingLogic | 计算多种优惠相互影响时的旅游团费
-@@P2412_08972@@ RuleArena | 查手册算行李费、核税或判断 NBA 交易能否成立
-@@P2410_06526@@ KOR-Bench | 学习陌生规则并当场解题
-@@P2408_15778@@ LogicGame | 执行给定步骤，或按游戏规则自行规划
+| 基准 | 任务 |
+| --- | --- |
+@@P2612_38322@@ CRRBench | 逐条审查合同风险，判断豁免条件是否成立
+@@P2610_19698@@ RuleTrek | 从多份文件中找齐事实和适用条款
+@@P2608_30413@@ DeReLab | 加入新证据，判断哪些结论需要撤回
+@@P2608_26832@@ RuleWeaver | 分别核对答案和所用规则
+@@P2604_04443@@ DeonticBench | 按税务、航空、移民和住房规定处理个案
+@@P2510_12409@@ PricingLogic | 计算多种优惠叠加后的旅游团费
+@@P2412_08972@@ RuleArena | 计算行李费和税额，判断 NBA 交易能否成立
+@@P2410_06526@@ KOR-Bench | 根据题目给出的陌生规则解题
+@@P2408_15778@@ LogicGame | 按游戏规则执行指定步骤或规划行动
 
 ## 方法与代码
 
-| 论文 | 做法 | 资源 |
-| --- | --- | --- |
-@@P2608_22753@@ DynaRule | 每推一步，重新选取这一步所需的规则
-@@P2606_05009@@ DAR | 把法规作为文件交给模型，允许按需查阅和计算
-@@P2510_12409@@ CaR | 将计价规则编成程序，再填入每笔订单的参数
-@@P2506_08672@@ RuleReasoner | 根据各类规则题的训练表现调整抽题比例
-@@P2411_03349@@ RuAG | 从历史数据中挖掘逻辑规则，写进提示供模型使用
-@@P2408_13654@@ Symbolic Working Memory | 每推出一条新事实，就将它写回工作记忆
+| 方法 | 做法 |
+| --- | --- |
+@@P2608_22753@@ DynaRule | 从规则库中逐步找出当前推导所需的条款
+@@P2606_05009@@ DAR | 让模型按需查阅法规原文并调用计算工具
+@@P2604_27960@@ LLM+ASP | 将默认规则和例外写成逻辑程序，用求解器检查并修正
+@@P2506_08672@@ RuleReasoner | 根据各类规则题的训练表现调整采样比例
+@@P2504_14089@@ LogicTree | 逐步匹配事实和规则，复用已经得到的结论
+@@P2408_13654@@ Symbolic Working Memory | 把每步推出的新事实写回工作记忆
 
----
-
-[按年份浏览](docs/all.md)　[2026](docs/all.md#2026) · [2025](docs/all.md#2025) · [2024](docs/all.md#2024)
+[全部论文](docs/all.md) · [2026](docs/all.md#2026) · [2025](docs/all.md#2025) · [2024](docs/all.md#2024)
 
 [离线检索](index.html) · [BibTeX](data/papers.bib) · [CSV](data/papers.csv) · [补充论文](CONTRIBUTING.md)

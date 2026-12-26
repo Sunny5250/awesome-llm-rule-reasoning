@@ -1,6 +1,6 @@
 # 规则推理分析
 
-[首页](../README.md) · [基准](benchmarks.md) · [方法](methods.md) · [分析](analysis.md) · [归纳](induction.md) · [全部](all.md)
+[首页](../README.md) · [推理](reasoning.md) · [基准](benchmarks.md) · [方法](methods.md) · [归纳](induction.md) · [全部](all.md)
 
 [2026](#2026) · [2025](#2025) · [2024](#2024)
 
@@ -9,10 +9,10 @@
 ### 2026-12
 
 - [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](https://arxiv.org/abs/2612.38409) · [GitHub](https://github.com/dududuck00/agent-memory-boundaries)<br>
-  税法或行李条款改动后，怎样只更新受影响的记忆？
+  只改一条税务或行李规定，检查模型能否更新相关记忆并保留其余判断。
 
 - [When the Rule Is Clear but the Case Isn't: How User Claims Shape LLM Advice](https://arxiv.org/abs/2612.37107) · [GitHub](https://github.com/jenhsia/user-claims-in-llm-advice)<br>
-  隐去资格判定所需事实，观察用户自称合格是否改变政策建议。
+  资格材料不全时，用户自称符合条件会改变模型的建议吗？
 
 ### 2026-11
 
@@ -32,7 +32,7 @@
   让小模型学两条新公式，比较看过例解后能否连续套用同一规则。
 
 - [AuDiR: Diagnosing Audio Reasoning with Rule and Percept Interventions](https://arxiv.org/abs/2611.12478)<br>
-  分别补充音频题所需的规则和听觉线索，区分听错、缺知识和用错规则。
+  分别给出声音线索和判定规则，区分听错、缺少规则和用错规则。
 
 - [Follow the Policy, Fail the Benchmark: Auditing and Revising Policy-Based Decision Benchmarks](https://arxiv.org/abs/2611.07042) · [GitHub](https://github.com/SugarRuy/BAR-Policy-Decision)<br>
   对照政策原文重算九个基准的答案，修正漏掉的条件和计分错误。
@@ -85,7 +85,7 @@
   以资格审查测试嵌套例外，比较直接作答与求解器执行模型所写规则。
 
 - [Immediate Inference: The Missing Foundation in Large Language Model Logical Reasoning](https://aclanthology.org/2026.acl-long.808/)<br>
-  明示命题换位规则，检验模型能否完成合法变换并拒绝无效变换。
+  给出命题换位规则，检查模型能否区分有效变换和无效变换。
 
 ### 2026-06
 
@@ -151,7 +151,7 @@
 ### 2025-10
 
 - [Normative Reasoning in Large Language Models: A Comparative Benchmark from Logical and Modal Perspectives](https://arxiv.org/abs/2510.26606) · [GitHub](https://github.com/kmineshima/NeuBAROCO)<br>
-  从义务规则和个案事实推出结论，比较肯定前件和否定后件等推理形式。
+  比较义务、许可和可能性判断，检查模型能否推出规范允许的结论。
 
 - [SOP-Maze: Evaluating Large Language Models on Complicated Business Standard Operating Procedures](https://arxiv.org/abs/2510.08942) · [GitHub](https://github.com/meituan-longcat/SOP-Maze)<br>
   让模型依据多轮对话选择业务规则分支，区分选项过多与嵌套过深的影响。
@@ -216,7 +216,7 @@
   比较常识和形式规则发生冲突时，模型与人如何使用推理规则。
 
 - [SylloBio-NLI: Evaluating Large Language Models on Biomedical Syllogistic Reasoning](https://arxiv.org/abs/2410.14399) · [GitHub](https://github.com/neuro-symbolic-ai/SylloBio-NLI)<br>
-  用生物医学事实实例化七类推理规则，分别检查结论和引用的前提。
+  用生物医学事实构造三段论，核查模型的结论和所引前提。
 
 - [Benchmarking Defeasible Reasoning with Large Language Models -- Initial Experiments and Future Directions](https://arxiv.org/abs/2410.12509)<br>
   将可撤销规则转写成自然语言，测试例外和冲突如何改变结论。

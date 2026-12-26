@@ -1,6 +1,6 @@
 # 规则归纳
 
-[首页](../README.md) · [基准](benchmarks.md) · [方法](methods.md) · [分析](analysis.md) · [归纳](induction.md) · [全部](all.md)
+[首页](../README.md) · [推理](reasoning.md) · [基准](benchmarks.md) · [方法](methods.md) · [分析](analysis.md) · [全部](all.md)
 
 [2026](#2026) · [2025](#2025) · [2024](#2024)
 

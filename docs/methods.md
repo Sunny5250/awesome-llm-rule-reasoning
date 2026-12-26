@@ -1,6 +1,6 @@
 # 规则推理方法
 
-[首页](../README.md) · [基准](benchmarks.md) · [方法](methods.md) · [分析](analysis.md) · [归纳](induction.md) · [全部](all.md)
+[首页](../README.md) · [推理](reasoning.md) · [基准](benchmarks.md) · [分析](analysis.md) · [归纳](induction.md) · [全部](all.md)
 
 [2026](#2026) · [2025](#2025) · [2024](#2024)
 
@@ -12,7 +12,7 @@
   将法律资源分配规则译为整数约束，检验方案是否合规且最优。
 
 - [When Useful Experience Fails Silently: Applicability Boundaries and Selective Adaptation of Agent Memory in Evolving Environments](https://arxiv.org/abs/2612.38409) · [GitHub](https://github.com/dududuck00/agent-memory-boundaries)<br>
-  税法或行李条款改动后，怎样只更新受影响的记忆？
+  只改一条税务或行李规定，检查模型能否更新相关记忆并保留其余判断。
 
 - [WitnessPlay: Autonomous Counterfactual Discovery Outperforms Frontier Judges in Reasoning RLVR](https://arxiv.org/abs/2612.32032)<br>
   修改验算程序中的一条规则，找出能重现错答的改法，再据此出题。
@@ -151,7 +151,7 @@
   双智能体分别依据规则扩展已有命题、从待证目标回溯前提。
 
 - [Thinking in Schemas: Robust Syllogistic Reasoning in LLMs](https://aclanthology.org/2026.acl-long.1897/)<br>
-  让模型先选出匹配前提的三段论规则，再代入具体词项推断。
+  先从前提中选出三段论模式，再代入具体词项判断结论。
 
 ### 2026-06
 
@@ -276,9 +276,6 @@
 
 ### 2025-10
 
-- [GraphCompliance: Structure-Aware Regulatory Compliance through Policy-Context Graph Alignment](https://arxiv.org/abs/2510.26309) · [GitHub](https://github.com/CHUNG-JiSeong/GraphCompliance)<br>
-  分别构建政策图和事实图，将条款条件与涉事主体、事件逐一对齐后判断合规性。
-
 - [Aligning Large Language Models with Procedural Rules: An Autoregressive State-Tracking Prompting for In-Game Trading](https://arxiv.org/abs/2510.25014)<br>
   记录上轮交易状态，检查成交前是否经过最终确认。
 
@@ -292,7 +289,7 @@
   从判例中识别适用法条，按行为、损害、因果和过错四要件认定侵权责任。
 
 - [PricingLogic: Evaluating LLMs Reasoning on Complex Tourism Pricing Tasks](https://arxiv.org/abs/2510.12409) · [GitHub](https://github.com/EIT-NLP/PricingLogic)<br>
-  从旅游订单提取计价参数，把多项优惠条款编成程序算出最终价格。
+  按旅客资格、票价和优惠叠加条件计算团费。
 
 - [Analyzing and Internalizing Complex Policy Documents for LLM Agents](https://arxiv.org/abs/2510.11588)<br>
   按业务分支条件复杂度生成任务，分离条件条款并定向合成预训练数据。
@@ -315,7 +312,7 @@
   生成逐条比对隐私法规与案例的推理链，用于训练及推断时的合规审查。
 
 - [Safety Compliance: Rethinking LLM Safety Reasoning through the Lens of Compliance](https://arxiv.org/abs/2509.22250)<br>
-  依据欧盟人工智能法和数据保护条例构造情境，训练模型判断行为合规性。
+  要求模型指出适用的欧盟法规，据此判断行为是否合规。
 
 ### 2025-08
 
@@ -379,7 +376,7 @@
   把政策分解为逻辑图，依据对话逐项赋值，判断是否合规或需要追问。
 
 - [SR-FoT: A Syllogistic-Reasoning Framework of Thought for Large Language Models Tackling Knowledge-based Reasoning Tasks](https://arxiv.org/abs/2501.11599) · [GitHub](https://github.com/RodeWayne/SR-FoT)<br>
-  让模型提出一般判据，再主动核实个案事实，按判据得出结论。
+  让模型先提出一般规则，再逐项核实个案前提并推出答案。
 
 ## 2024
 
